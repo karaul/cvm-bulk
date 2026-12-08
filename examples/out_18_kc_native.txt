@@ -1,0 +1,2 @@
+unknowns = 17153; s/k = +1 S[18] -2 S[12] -1 S[9] +1 S[8] +2 S[6] -1 S[4]; tables built in 1 s; engine: native (c)
+K_c = 0.220003 (paper 0.2199); deviation from 0.22165: 0.74%  (14 s)

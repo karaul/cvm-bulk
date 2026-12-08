@@ -1,0 +1,38 @@
+--- 1. verbose по умолчанию (True): быстрый поиск молчит
+    beta_c = 0.425464
+--- 2. verbose="all": все шаги прохода и деления пополам (точность 1e-5 для краткости)
+[critical point     0.0 s] scan beta = 0.380000: h/m = +0.083017, CG passes 82
+[critical point     0.0 s] scan beta = 0.390000: h/m = +0.058182, CG passes 60
+[critical point     0.0 s] scan beta = 0.400000: h/m = +0.037254, CG passes 59
+[critical point     0.0 s] scan beta = 0.410000: h/m = +0.019995, CG passes 60
+[critical point     0.0 s] scan beta = 0.420000: h/m = +0.006178, CG passes 63
+[critical point     0.0 s] scan beta = 0.430000: h/m = -0.004428, CG passes 71
+[critical point     0.0 s] sign change: beta_c is between 0.420000 and 0.430000; bisection to width 1e-05
+[critical point     0.0 s] bisection 1: beta = 0.425000000, h/m = +4.883e-04; bracket [0.425000000, 0.430000000], width 5.0e-03
+[critical point     0.0 s] bisection 2: beta = 0.427500000, h/m = -2.064e-03; bracket [0.425000000, 0.427500000], width 2.5e-03
+[critical point     0.0 s] bisection 3: beta = 0.426250000, h/m = -8.120e-04; bracket [0.425000000, 0.426250000], width 1.2e-03
+[critical point     0.0 s] bisection 4: beta = 0.425625000, h/m = -1.678e-04; bracket [0.425000000, 0.425625000], width 6.2e-04
+[critical point     0.0 s] bisection 5: beta = 0.425312500, h/m = +1.587e-04; bracket [0.425312500, 0.425625000], width 3.1e-04
+[critical point     0.0 s] bisection 6: beta = 0.425468750, h/m = -4.927e-06; bracket [0.425312500, 0.425468750], width 1.6e-04
+[critical point     0.0 s] bisection 7: beta = 0.425390625, h/m = +7.681e-05; bracket [0.425390625, 0.425468750], width 7.8e-05
+[critical point     0.0 s] bisection 8: beta = 0.425429688, h/m = +3.592e-05; bracket [0.425429688, 0.425468750], width 3.9e-05
+[critical point     0.0 s] bisection 9: beta = 0.425449219, h/m = +1.549e-05; bracket [0.425449219, 0.425468750], width 2.0e-05
+[critical point     0.0 s] bisection 10: beta = 0.425458984, h/m = +5.282e-06; bracket [0.425458984, 0.425468750], width 9.8e-06
+[critical point     0.0 s] beta_c = 0.425463867
+    beta_c = 0.425464
+--- 3. verbose по умолчанию на долгом счете (18 узлов в 3D): вывод включается сам через несколько секунд
+[critical point     2.4 s] scan beta = 0.219000: h/m = +0.009398, CG passes 276
+[critical point     3.4 s] scan beta = 0.219700: h/m = +0.002794, CG passes 130
+[critical point     4.5 s] scan beta = 0.220400: h/m = -0.003591, CG passes 133
+[critical point     4.5 s] sign change: beta_c is between 0.219700 and 0.220400; bisection to width 1e-05
+[critical point     5.6 s] bisection 1: beta = 0.220050000, h/m = -4.260e-04; bracket [0.219700000, 0.220050000], width 3.5e-04
+[critical point     6.5 s] bisection 2: beta = 0.219875000, h/m = +1.177e-03; bracket [0.219875000, 0.220050000], width 1.8e-04
+[critical point     7.4 s] bisection 3: beta = 0.219962500, h/m = +3.739e-04; bracket [0.219962500, 0.220050000], width 8.8e-05
+[critical point     8.5 s] bisection 4: beta = 0.220006250, h/m = -2.652e-05; bracket [0.219962500, 0.220006250], width 4.4e-05
+[critical point     9.5 s] bisection 5: beta = 0.219984375, h/m = +1.736e-04; bracket [0.219984375, 0.220006250], width 2.2e-05
+[critical point    10.0 s] bisection 6: beta = 0.219995313, h/m = +7.350e-05; bracket [0.219995313, 0.220006250], width 1.1e-05
+[critical point    10.6 s] bisection 7: beta = 0.220000781, h/m = +2.348e-05; bracket [0.220000781, 0.220006250], width 5.5e-06
+[critical point    10.6 s] beta_c = 0.220003516
+    K_c = 0.220004
+--- 4. verbose=False: ничего
+    K_c = 0.22001

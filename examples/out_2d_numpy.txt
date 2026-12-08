@@ -1,0 +1,8 @@
+2x2: unknowns = 5; s/k = +1 S[4] -2 S[2] +1 S[1]; (beta J)_c = 0.412258  deviation 6.45%  [numpy, 0.0 s]
+K1 (star) alone: unknowns = 10; s/k = +1 S[5] -2 S[2] -2 S[2] +4 S[1]; no critical point: solution lost at beta J = 0.240  [numpy, 0.1 s]
+K1 + 2x2: unknowns = 11; s/k = +1 S[5] +1 S[4] -4 S[3] +2 S[2]; (beta J)_c = 0.419035  deviation 4.91%  [numpy, 0.2 s]
+3x3: unknowns = 85; s/k = +1 S[9] -2 S[6] +1 S[4]; (beta J)_c = 0.426203  deviation 3.29%  [numpy, 0.9 s]
+3x4 minus corners, both orientations: unknowns = 63; s/k = +2 S[8] -4 S[6] +1 S[5] +1 S[4]; (beta J)_c = 0.426165  deviation 3.30%  [numpy, 0.9 s]
+cross 4x4: unknowns = 515; s/k = +1 S[12] -2 S[8] -2 S[7] +4 S[6] -1 S[5]; (beta J)_c = 0.429561  deviation 2.52%  [numpy, 4.1 s]
+2x6, one orientation: unknowns = 830; s/k = +1 S[12] -1 S[10] -1 S[6] +1 S[5]; (beta J)_c = 0.430297  deviation 2.36%  [numpy, 3.9 s]
+4x4 minus 2 diagonal corners, both orientations: unknowns = 3303; s/k = +2 S[14] -1 S[12] -4 S[10] -4 S[10] +8 S[9] +1 S[9] -2 S[8]; (beta J)_c = 0.431018  deviation 2.19%  [numpy, 46.5 s]

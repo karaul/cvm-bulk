@@ -1,0 +1,35 @@
+4x4: unknowns 7625, s/k = +1 S[16] -2 S[12] +1 S[9], kernel native (c), tables 0 s
+[critical point     0.7 s] scan beta = 0.380000: h/m = +0.084140, CG passes 537
+[critical point     1.1 s] scan beta = 0.390000: h/m = +0.059744, CG passes 352
+[critical point     1.6 s] scan beta = 0.400000: h/m = +0.039411, CG passes 406
+[critical point     2.1 s] scan beta = 0.410000: h/m = +0.022948, CG passes 461
+[critical point     2.8 s] scan beta = 0.420000: h/m = +0.010181, CG passes 544
+[critical point     3.6 s] scan beta = 0.430000: h/m = +0.000937, CG passes 716
+[critical point     4.5 s] scan beta = 0.440000: h/m = -0.004988, CG passes 712
+[critical point     4.5 s] sign change: beta_c is between 0.430000 and 0.440000; bisection to width 1e-09
+[critical point     5.3 s] bisection 1: beta = 0.435000000, h/m = -2.425e-03; bracket [0.430000000, 0.435000000], width 5.0e-03
+[critical point     6.0 s] bisection 2: beta = 0.432500000, h/m = -8.464e-04; bracket [0.430000000, 0.432500000], width 2.5e-03
+[critical point     6.7 s] bisection 3: beta = 0.431250000, h/m = +1.932e-05; bracket [0.431250000, 0.432500000], width 1.3e-03
+[critical point     7.4 s] bisection 4: beta = 0.431875000, h/m = -4.200e-04; bracket [0.431250000, 0.431875000], width 6.2e-04
+[critical point     8.1 s] bisection 5: beta = 0.431562500, h/m = -2.019e-04; bracket [0.431250000, 0.431562500], width 3.1e-04
+[critical point     8.7 s] bisection 6: beta = 0.431406250, h/m = -9.169e-05; bracket [0.431250000, 0.431406250], width 1.6e-04
+[critical point     9.3 s] bisection 7: beta = 0.431328125, h/m = -3.629e-05; bracket [0.431250000, 0.431328125], width 7.8e-05
+[critical point     9.9 s] bisection 8: beta = 0.431289062, h/m = -8.508e-06; bracket [0.431250000, 0.431289062], width 3.9e-05
+[critical point    10.4 s] bisection 9: beta = 0.431269531, h/m = +5.413e-06; bracket [0.431269531, 0.431289062], width 2.0e-05
+[critical point    11.0 s] bisection 10: beta = 0.431279297, h/m = -1.546e-06; bracket [0.431269531, 0.431279297], width 9.8e-06
+[critical point    11.3 s] bisection 11: beta = 0.431274414, h/m = +1.922e-06; bracket [0.431274414, 0.431279297], width 4.9e-06
+[critical point    11.8 s] bisection 12: beta = 0.431276855, h/m = +1.757e-07; bracket [0.431276855, 0.431279297], width 2.4e-06
+[critical point    12.3 s] bisection 13: beta = 0.431278076, h/m = -6.738e-07; bracket [0.431276855, 0.431278076], width 1.2e-06
+[critical point    12.8 s] bisection 14: beta = 0.431277466, h/m = -2.403e-07; bracket [0.431276855, 0.431277466], width 6.1e-07
+[critical point    13.3 s] bisection 15: beta = 0.431277161, h/m = -2.461e-08; bracket [0.431276855, 0.431277161], width 3.1e-07
+[critical point    13.7 s] bisection 16: beta = 0.431277008, h/m = +9.016e-08; bracket [0.431277008, 0.431277161], width 1.5e-07
+[critical point    13.8 s] bisection 17: beta = 0.431277084, h/m = +3.742e-09; bracket [0.431277084, 0.431277161], width 7.6e-08
+[critical point    14.0 s] bisection 18: beta = 0.431277122, h/m = +2.707e-09; bracket [0.431277122, 0.431277161], width 3.8e-08
+[critical point    14.2 s] bisection 19: beta = 0.431277142, h/m = -2.507e-08; bracket [0.431277122, 0.431277142], width 1.9e-08
+[critical point    14.5 s] bisection 20: beta = 0.431277132, h/m = -1.351e-08; bracket [0.431277122, 0.431277132], width 9.5e-09
+[critical point    14.7 s] bisection 21: beta = 0.431277127, h/m = -1.220e-08; bracket [0.431277122, 0.431277127], width 4.8e-09
+[critical point    14.9 s] bisection 22: beta = 0.431277125, h/m = -9.456e-09; bracket [0.431277122, 0.431277125], width 2.4e-09
+[critical point    15.3 s] bisection 23: beta = 0.431277124, h/m = -1.169e-08; bracket [0.431277122, 0.431277124], width 1.2e-09
+[critical point    15.6 s] bisection 24: beta = 0.431277123, h/m = -5.227e-09; bracket [0.431277122, 0.431277123], width 6.0e-10
+[critical point    15.6 s] beta_c = 0.431277123
+4x4: K_c = 0.431277, deviation 2.135 %, total 16 s, stats {'points': 31, 'passes': 13172, 'beta_lo': 0.43127712249755856}

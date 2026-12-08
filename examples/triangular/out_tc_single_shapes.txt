@@ -1,0 +1,99 @@
+
+=== trapezoids n = 2, one orientation: 3 sites, stabilizer of 6 operations, 3 unknowns, sum rules (1, 3, 1)
+  entropy: +1x1 S[3]  -2x1 S[1]
+  picture: \tricluster{0/0,1/0,1/1}
+  zero of the inverse susceptibility: beta_c = 0.211824 (-22.88% of exact)  [0s]
+  beta 0.24: reaches h = 0, m = 0.67731647   exact 0.00000000  [0s]
+  beta 0.26: reaches h = 0, m = 0.79535661   exact 0.00000000  [0s]
+  beta 0.28: reaches h = 0, m = 0.86221564   exact 0.73105165  [0s]
+  beta 0.3: reaches h = 0, m = 0.90381340   exact 0.86959604  [0s]
+  beta 0.35: reaches h = 0, m = 0.95694476   exact 0.95250046  [0s]
+
+=== trapezoids n = 3, one orientation: 5 sites, stabilizer of 2 operations, 15 unknowns, sum rules (1, 3, 2)
+  entropy: +1x1 S[5]  -1x1 S[3]  -1x1 S[2]  +1x1 S[1]
+  picture: \tricluster{0/0,1/0,1/1,2/0,2/1}
+  zero of the inverse susceptibility: beta_c = 0.255413 (-7.01% of exact)  [0s]
+  beta 0.24: reaches h = 0, m = 0.00000000   exact 0.00000000  [0s]
+  beta 0.26: reaches h = 0, m = 0.48037303   exact 0.00000000  [0s]
+  beta 0.28: reaches h = 0, m = 0.78897870   exact 0.73105165  [0s]
+  beta 0.3: reaches h = 0, m = 0.87619896   exact 0.86959604  [0s]
+  beta 0.35: reaches h = 0, m = 0.95277033   exact 0.95250046  [0s]
+
+=== trapezoids n = 4, one orientation: 7 sites, stabilizer of 2 operations, 55 unknowns, sum rules (1, 3, 2)
+  entropy: +1x1 S[7]  -1x1 S[5]  -1x1 S[3]  +1x1 S[2]
+  picture: \tricluster{0/0,1/0,1/1,2/0,2/1,3/0,3/1}
+  zero of the inverse susceptibility: beta_c = 0.261910 (-4.64% of exact)  [0s]
+  beta 0.24: reaches h = 0, m = 0.00000000   exact 0.00000000  [0s]
+  beta 0.26: reaches h = 0, m = 0.00000000   exact 0.00000000  [0s]
+  beta 0.28: reaches h = 0, m = 0.76572024   exact 0.73105165  [0s]
+  beta 0.3: reaches h = 0, m = 0.87177294   exact 0.86959604  [0s]
+  beta 0.35: reaches h = 0, m = 0.95253954   exact 0.95250046  [0s]
+
+=== trapezoids n = 5, one orientation: 9 sites, stabilizer of 2 operations, 208 unknowns, sum rules (1, 3, 2)
+  entropy: +1x1 S[9]  -1x1 S[7]  -1x1 S[4]  +1x1 S[3]
+  picture: \tricluster{0/0,1/0,1/1,2/0,2/1,3/0,3/1,4/0,4/1}
+  zero of the inverse susceptibility: beta_c = 0.265165 (-3.45% of exact)  [1s]
+  beta 0.24: reaches h = 0, m = -0.00000000   exact 0.00000000  [1s]
+  beta 0.26: reaches h = 0, m = -0.00000000   exact 0.00000000  [1s]
+  beta 0.28: reaches h = 0, m = 0.75363030   exact 0.73105165  [1s]
+  beta 0.3: reaches h = 0, m = 0.87040732   exact 0.86959604  [1s]
+  beta 0.35: reaches h = 0, m = 0.95250673   exact 0.95250046  [1s]
+
+=== trapezoids n = 6, one orientation: 11 sites, stabilizer of 2 operations, 802 unknowns, sum rules (1, 3, 2)
+  entropy: +1x1 S[11]  -1x1 S[9]  -1x1 S[5]  +1x1 S[4]
+  picture: \tricluster{0/0,1/0,1/1,2/0,2/1,3/0,3/1,4/0,4/1,5/0,5/1}
+  zero of the inverse susceptibility: beta_c = 0.267078 (-2.76% of exact)  [7s]
+  beta 0.24: reaches h = 0, m = 0.00000000   exact 0.00000000  [7s]
+  beta 0.26: reaches h = 0, m = 0.00000000   exact 0.00000000  [7s]
+  beta 0.28: reaches h = 0, m = 0.74662591   exact 0.73105165  [7s]
+  beta 0.3: reaches h = 0, m = 0.86993230   exact 0.86959604  [8s]
+  beta 0.35: reaches h = 0, m = 0.95250159   exact 0.95250046  [9s]
+
+=== trapezoids n = 7, one orientation: 13 sites, stabilizer of 2 operations, 3144 unknowns, sum rules (1, 3, 2)
+  entropy: +1x1 S[13]  -1x1 S[11]  -1x1 S[6]  +1x1 S[5]
+  picture: \tricluster{0/0,1/0,1/1,2/0,2/1,3/0,3/1,4/0,4/1,5/0,5/1,6/0,6/1}
+  zero of the inverse susceptibility: beta_c = 0.268340 (-2.30% of exact)  [1s]
+  beta 0.24: reaches h = 0, m = -0.00000000   exact 0.00000000  [2s]
+  beta 0.26: reaches h = 0, m = -0.00000000   exact 0.00000000  [4s]
+  beta 0.28: reaches h = 0, m = 0.74221224   exact 0.73105165  [5s]
+  beta 0.3: reaches h = 0, m = 0.86974634   exact 0.86959604  [7s]
+  beta 0.35: reaches h = 0, m = 0.95250068   exact 0.95250046  [17s]
+
+=== rows n = 1, one orientation: 7 sites, stabilizer of 12 operations, 22 unknowns, sum rules (1, 3, 2)
+  entropy: +1x1 S[7]  -1x3 S[4]  +1x2 S[3]
+  picture: \tricluster{0/0,0/1,1/0,1/1,1/2,2/1,2/2}
+  zero of the inverse susceptibility: beta_c = 0.263501 (-4.06% of exact)  [0s]
+  beta 0.24: reaches h = 0, m = 0.00000000   exact 0.00000000  [0s]
+  beta 0.26: reaches h = 0, m = -0.00000000   exact 0.00000000  [0s]
+  beta 0.28: reaches h = 0, m = 0.76020417   exact 0.73105165  [0s]
+  beta 0.3: reaches h = 0, m = 0.87108166   exact 0.86959604  [0s]
+  beta 0.35: reaches h = 0, m = 0.95252033   exact 0.95250046  [0s]
+
+=== rows n = 2, one orientation: 10 sites, stabilizer of 4 operations, 263 unknowns, sum rules (1, 3, 2)
+  entropy: +1x1 S[10]  -1x1 S[7]  -1x2 S[6]  +1x2 S[5]
+  picture: \tricluster{0/0,0/1,1/0,1/1,1/2,2/0,2/1,2/2,3/1,3/2}
+  zero of the inverse susceptibility: beta_c = 0.266389 (-3.01% of exact)  [2s]
+  beta 0.24: reaches h = 0, m = 0.00000000   exact 0.00000000  [2s]
+  beta 0.26: reaches h = 0, m = 0.00000000   exact 0.00000000  [2s]
+  beta 0.28: reaches h = 0, m = 0.74957196   exact 0.73105165  [2s]
+  beta 0.3: reaches h = 0, m = 0.87012408   exact 0.86959604  [2s]
+  beta 0.35: reaches h = 0, m = 0.95250347   exact 0.95250046  [2s]
+
+=== rows n = 3, one orientation: 13 sites, stabilizer of 4 operations, 1911 unknowns, sum rules (1, 3, 2)
+  entropy: +1x1 S[13]  -1x1 S[10]  -1x2 S[8]  +1x2 S[7]
+  picture: \tricluster{0/0,0/1,1/0,1/1,1/2,2/0,2/1,2/2,3/0,3/1,3/2,4/1,4/2}
+  zero of the inverse susceptibility: beta_c = 0.268030 (-2.41% of exact)  [2s]
+  beta 0.24: reaches h = 0, m = 0.00000000   exact 0.00000000  [3s]
+  beta 0.26: reaches h = 0, m = -0.00000000   exact 0.00000000  [4s]
+  beta 0.28: reaches h = 0, m = 0.74362433   exact 0.73105165  [6s]
+  beta 0.3: reaches h = 0, m = 0.86980723   exact 0.86959604  [8s]
+  beta 0.35: reaches h = 0, m = 0.95250097   exact 0.95250046  [18s]
+
+=== rows n = 4, one orientation: 16 sites, stabilizer of 4 operations, 14719 unknowns, sum rules (1, 3, 2)
+  entropy: +1x1 S[16]  -1x1 S[13]  -1x2 S[10]  +1x2 S[9]
+  picture: \tricluster{0/0,0/1,1/0,1/1,1/2,2/0,2/1,2/2,3/0,3/1,3/2,4/0,4/1,4/2,5/1,5/2}
+  zero of the inverse susceptibility: beta_c = 0.269101 (-2.02% of exact)  [18s]
+  beta 0.24: reaches h = 0, m = 0.00000000   exact 0.00000000  [30s]
+  beta 0.26: reaches h = 0, m = 0.00000000   exact 0.00000000  [47s]
+  beta 0.28: reaches h = 0, m = 0.73997204   exact 0.73105165  [79s]
+  beta 0.3: reaches h = 0, m = 0.86968813   exact 0.86959604  [138s]

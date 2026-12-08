@@ -1,0 +1,27 @@
+1. obvious trajectory, strip 2x7, beta J = 0.50: 2x2[4] -> 2x3[6] -> 2x4[8] -> 2x5[10] -> 2x6[12] -> 2x7[14]
+   level 0 (4 sites, 5 unknowns): first level; m = 0.91345597, beta f = -1.0257479116, Newton 4, CG 11, max|R| 7e-12 (0.0 s)
+   level 1 (6 sites, 19 unknowns): start m = 0.913456, admixture 0.0e+00; m = 0.91202031, beta f = -1.0257826234, Newton 5, CG 49, max|R| 8e-14 (0.0 s)
+   level 2 (8 sites, 62 unknowns): start m = 0.912020, admixture 0.0e+00; m = 0.91155845, beta f = -1.0257902569, Newton 4, CG 118, max|R| 4e-11 (0.0 s)
+   level 3 (10 sites, 226 unknowns): start m = 0.911558, admixture 0.0e+00; m = 0.91140642, beta f = -1.0257920949, Newton 4, CG 310, max|R| 2e-11 (0.0 s)
+   level 4 (12 sites, 830 unknowns): start m = 0.911406, admixture 0.0e+00; m = 0.91135316, beta f = -1.0257925894, Newton 4, CG 556, max|R| 1e-11 (0.1 s)
+   level 5 (14 sites, 3214 unknowns): start m = 0.911353, admixture 0.0e+00; m = 0.91133322, beta f = -1.0257927371, Newton 4, CG 850, max|R| 5e-10 (0.4 s)
+2. obvious trajectory, rectangle 3x4, beta J = 0.50: 2x2[4] -> 2x3[6] -> 3x3[9] -> 3x4[12]
+   level 0 (4 sites, 5 unknowns): first level; m = 0.91345597, beta f = -1.0257479116, Newton 4, CG 11, max|R| 7e-12 (0.0 s)
+   level 1 (6 sites, 19 unknowns): start m = 0.913456, admixture 0.0e+00; m = 0.91202031, beta f = -1.0257826234, Newton 5, CG 49, max|R| 8e-14 (0.0 s)
+   level 2 (9 sites, 85 unknowns): start m = 0.910999, admixture 1.2e-03; m = 0.91154564, beta f = -1.0257904246, Newton 9, CG 220, max|R| 1e-11 (0.0 s)
+   level 3 (12 sites, 898 unknowns): start m = 0.909711, admixture 2.0e-03; m = 0.91139667, beta f = -1.0257921900, Newton 12, CG 1312, max|R| 4e-11 (0.1 s)
+3. obvious trajectory, 3D 3x3x2 (18-point, D4h), T = 3.7: 2x2x2[8] -> 3x2x2[12] -> 3x3x2[18]
+   level 0 (8 sites, 33 unknowns): first level; m = 0.83996625, beta f = -0.8635826136, Newton 4, CG 19, max|R| 1e-13 (0.0 s)
+   level 1 (12 sites, 549 unknowns): start m = 0.839966, admixture 0.0e+00; m = 0.83993998, beta f = -0.8635832124, Newton 4, CG 215, max|R| 1e-11 (0.1 s)
+   level 2 (18 sites, 17153 unknowns): start m = 0.839928, admixture 1.5e-05; m = 0.83992560, beta f = -0.8635835304, Newton 8, CG 1075, max|R| 6e-11 (9.7 s)
+4. not obvious: cross 4x4 -> None ; trajectory given in the input: 2x2 -> K1+2x2 -> 3x3 -> cross 4x4
+   level 0 (4 sites, 5 unknowns): first level; m = 0.91345597, beta f = -1.0257479116, Newton 4, CG 11, max|R| 7e-12 (0.0 s)
+   level 1 (5+4 sites, 11 unknowns): start m = 0.913434, admixture 0.0e+00; m = 0.91223872, beta f = -1.0257784282, Newton 5, CG 45, max|R| 4e-14 (0.0 s)
+   level 2 (9 sites, 85 unknowns): start m = 0.912194, admixture 2.2e-05; m = 0.91154564, beta f = -1.0257904246, Newton 8, CG 188, max|R| 2e-12 (0.0 s)
+   level 3 (12 sites, 515 unknowns): start m = 0.911374, admixture 1.9e-04; m = 0.91137592, beta f = -1.0257923999, Newton 9, CG 724, max|R| 5e-11 (0.1 s)
+5. given trajectory: 2x2 -> 3x3 -> cross 4x4 -> 4x4 minus 2 diagonal corners (both orientations)
+   level 0 (4 sites, 5 unknowns): first level; m = 0.91345597, beta f = -1.0257479116, Newton 4, CG 11, max|R| 7e-12 (0.0 s)
+   level 1 (9 sites, 85 unknowns): start m = 0.911852, admixture 1.7e-03; m = 0.91154564, beta f = -1.0257904246, Newton 10, CG 216, max|R| 9e-12 (0.0 s)
+   level 2 (12 sites, 515 unknowns): start m = 0.911374, admixture 1.9e-04; m = 0.91137592, beta f = -1.0257923999, Newton 9, CG 729, max|R| 3e-11 (0.1 s)
+   level 3 (14+14 sites, 3303 unknowns): start m = 0.911307, admixture 7.5e-05; m = 0.91134840, beta f = -1.0257926276, Newton 17, CG 3645, max|R| 3e-09 (1.7 s)
+exact magnetization at beta J = 0.50: 0.91131938

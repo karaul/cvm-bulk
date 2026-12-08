@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+# compiled kernel: built locally with native/build.py
+*.so
+*.dll
+*.dylib
+# working files of long runs
+*.tmp
+*.carry.npz
+*.npy
+*.log
+# gfortran module file
+*.mod

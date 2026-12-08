@@ -1,0 +1,250 @@
+# cvm-bulk
+
+Cluster variation method (CVM) for the homogeneous phase of the Ising model / lattice gas
+on the square (2D), triangular (2D) and simple cubic (3D) lattices, for an arbitrary set of basic
+clusters. One code serves all three lattices.
+
+- **Geometry is automatic.** Cluster shapes, the symmetry group of the lattice, the Möbius
+  (overlap) coefficients and the types of correlation functions are built from the list of
+  basic clusters.
+- **Three ways to solve the equations.** Matrix-free Newton–Krylov (default), Newton with the
+  assembled Jacobian and a direct factorization, and a natural iteration in the spirit of Kikuchi.
+- **Compiled kernel.** The heavy passes run in a small shared library (Fortran, with a C twin
+  behind the same interface). A pure numpy kernel is the reference and the fallback.
+- **Good starting points.** The 2×2 approximation on the square lattice is solved in closed form
+  (module `plaquette.py`, taken from [cvm-plaquette](https://github.com/karaul/cvm-plaquette), arXiv:2612.06364).
+  Larger clusters start from a chain of smaller approximations or from the 2×2 solution spread
+  over their plaquettes.
+
+The largest approximations run so far are strips up to 2×11 on the square lattice
+(788 734 unknowns) and 23-site clusters on the simple cubic lattice.
+
+The package builds on the journal articles E. V. Votyakov and Yu. K. Tovbin,
+Russ. J. Phys. Chem. A **97**, 1089 (2023) and **97**, 947 (2023).
+
+## Contents
+
+- [Install](#install)
+- [Quick start](#quick-start)
+- [Solving at a given temperature](#solving-at-a-given-temperature)
+- [Solution methods](#solution-methods)
+- [Initial guess](#initial-guess)
+- [Progress output and work limit](#progress-output-and-work-limit)
+- [Compiled kernel](#compiled-kernel)
+- [Examples](#examples)
+- [Tests](#tests)
+- [Repository layout](#repository-layout)
+- [Notation](#notation)
+- [Status and limitations](#status-and-limitations)
+- [Questions](#questions)
+- [License](#license)
+
+## Install
+
+    git clone https://github.com/karaul/cvm-bulk.git
+    cd cvm-bulk
+    pip install -e .
+    python native/build.py        # optional: compiled kernel, needs gfortran or gcc
+
+Requires Python ≥ 3.9, numpy and scipy; pytest for the tests. Tested with Python 3.13 and in
+Google Colab. Without the compiled kernel everything works on numpy, several times slower.
+
+## Quick start
+
+```python
+from cvm_bulk import CVM, Lattice, cross, star, box, critical_point
+
+# 2D: the 4x4 square without corners on the square lattice
+m = CVM([cross(4)], Lattice(2, "D4"), engine="auto")
+print(m.n_unknowns, m.entropy_formula())       # 515   +1 S[12] -2 S[8] -2 S[7] +4 S[6] -1 S[5]
+print(critical_point(m, 0.30)[0])              # 0.429561  (exact 0.440687)
+
+# 3D: star + cube on the simple cubic lattice
+m = CVM([star(3), box(2, 2, 2)], Lattice(3, "Oh"), symmetrize=True, engine="auto")
+print(critical_point(m, 0.15, step=0.005)[0])  # 0.218638
+```
+
+A model is defined by a list of basic clusters and a lattice. Clusters are lists of sites;
+`box`, `rect`, `star`, `cross`, `remove` and `from_ascii` build the common shapes.
+`Lattice(dim, group)` takes the point group by name (`"D4"`, `"D2"`, `"D2d"` in 2D;
+`"Oh"`, `"D4h"` in 3D; `"C1"`, `"full"`) or as a list of operations.
+
+The triangular lattice is selected by `kind`; a site `(x, y)` is the Eisenstein integer x + yω,
+and `triangle`, `tri`, `trapezoid`, `disk`, `hexagon` build its own shapes:
+
+```python
+from cvm_bulk import triangle, hexagon
+tr = Lattice(2, "D6", kind="triangular")
+m = CVM([hexagon()], tr, engine="auto")        # a site with its six neighbours
+print(critical_point(m, 0.15)[0])              # 0.263501  (exact ln(3)/4 = 0.274653)
+```
+
+## Solving at a given temperature
+
+```python
+m = CVM([cross(4)], Lattice(2, "D4"), engine="auto")     # the 4x4 square without corners, square lattice
+r = m.solve(0.40)                    # equilibrium at beta*J = 0.40, zero field
+r = m.solve(0.40, h=0.05)            # in a field (h in units of J)
+r = m.solve(0.46, m0=0.8)            # ordered branch below the critical temperature
+r = m.solve(0.43, m_fixed=1e-4)      # fixed magnetization; r.h is the field that gives it
+
+r.m, r.h, r.beta_f                   # magnetization, field, free energy beta*f per site
+r.xi                                 # correlation functions by type
+r.residual, r.iterations, r.n_cg     # max |R|, Newton iterations, conjugate-gradient passes
+r.info                               # how the run started and, for method="full", Jacobian data
+```
+
+`solve` raises `Divergence` when no solution is found; `solve_ok(model, beta, ...)` returns
+`None` instead. `critical_point(model, start)` follows the solution at a small fixed
+magnetization until the inverse susceptibility changes sign and refines the point by bisection.
+
+## Solution methods
+
+| `method` | what it does | when to use |
+|---|---|---|
+| `"newton"` (default) | Newton–Krylov: each Newton step is solved by preconditioned conjugate gradients, no matrix is stored | always; the only option for large clusters |
+| `"full"` | Newton with the Jacobian assembled column by column, Cholesky in place (LU if the Jacobian is not positive definite) | cross-checks and unstable stationary points; up to about 12 500 unknowns (1.2 GB) |
+| `"natural"` | natural iteration in the correlation-function variables | comparison; linear convergence, slows down near the critical point |
+
+```python
+r = m.solve(beta, method="full")
+r.info["positive_definite"]          # False: the state found is a saddle, not a minimum
+```
+
+The two Newton methods give the same solution (to 3·10⁻¹¹ on strips 2×2 … 2×8). They differ
+near unstable states: `"full"` converges to the nearest stationary point, `"newton"` moves
+to a minimum. A symmetric state (zero field, all odd correlation functions zero) is solved
+by `"full"` in the block of even types only, which halves the Jacobian.
+
+## Initial guess
+
+| start | how to get it | comment |
+|---|---|---|
+| closed form for 2×2 | automatic for the 2×2 approximation on the square lattice | no iterations at all; formulas of the cvm-plaquette package, module `cvm_bulk/plaquette.py` |
+| chain | `solve_along(lattice, beta, basics=[rect(2, 8)])` | 2×2 → 2×3 → … → target, each solution transferred to the next level; the fastest start |
+| plaquette spread | `model.solve(beta, start="plaquette")` | the 2×2 solution spread over the plaquettes of the target cluster, one solve; used by `solve_along` when no obvious chain exists (crosses, several basic clusters) |
+| cold | `model.solve(beta, start="cold")` | uncorrelated state with magnetization `m0`; the default for clusters other than 2×2 |
+| given | `model.solve(beta, xi0=xi)` | any previous solution, e.g. at a neighbouring temperature |
+
+```python
+from cvm_bulk import solve_along, rect, cross, star
+levels = solve_along(Lattice(2, "D4"), 0.46, basics=[rect(2, 7)])            # obvious chain
+levels = solve_along(Lattice(2, "D4"), 0.46,                                 # chain given explicitly
+                     trajectory=[[rect(2, 2)], [star(2), rect(2, 2)], [rect(3, 3)], [cross(4)]])
+model, result = levels[-1]
+result.info["start"]                 # "algebraic", "plaquette", "cold" or "given"
+```
+
+Time to the solution of the 2×10 strip (compiled kernel, tables excluded):
+
+| task | chain | plaquette spread |
+|---|---|---|
+| symmetric solution at the exact critical point | 36 s | 47 s |
+| ordered phase, βJ = 0.46 | 81 s | 176 s |
+| fixed magnetization 10⁻⁴, βJ = 0.43 | 50 s | 53 s |
+
+All starts lead to the same solution. On the 2×9 strip the cold start is 1.7–1.9 times slower
+than the chain for the first and third task and did not converge within 20 000 passes for the
+ordered phase.
+
+## Progress output and work limit
+
+Every potentially long operation takes `verbose` (default `True`): lines are printed once an
+operation runs longer than `cvm_bulk.progress.DELAY` seconds (5 by default), so quick
+calculations stay silent. `"all"` prints always, `False` never.
+
+```python
+r = m.solve(K, m_fixed=1e-4, xi0=xi, max_passes=6000)    # Divergence after 6000 passes
+```
+
+Without `max_passes` a point that has no solution can run for a long time.
+
+## Compiled kernel
+
+Almost all the time goes into four operations (forward pass, Jacobian-vector product,
+backward pass used as a preconditioner, and the conjugate-gradient loop). They are implemented
+in `native/cvm_kernel.f90` and in the C twin `native/cvm_kernel.c` and called through `ctypes`.
+The kernel knows nothing about the lattice: all geometry arrives in tables.
+
+    python native/build.py            # gfortran if present, otherwise gcc
+    python native/build.py fortran
+    python native/build.py c
+
+```python
+CVM(basics, lattice)                     # engine="numpy": the reference kernel (default)
+CVM(basics, lattice, engine="auto")      # the compiled library if it is found, otherwise numpy
+CVM(basics, lattice, engine="c")         # or "fortran", "native": error if the library is missing
+model.kernel.name                        # which kernel is actually in use
+```
+
+With `engine="auto"` a missing library is replaced by numpy without a message, so check
+`model.kernel.name` before a long run. The library is searched in the environment variable
+`CVM_KERNEL_LIB` and next to `cvm_bulk/kernel.py`. One conjugate-gradient pass is 7–9 times
+faster in the compiled kernel than in numpy.
+
+## Examples
+
+Scripts in `examples/` print their results; the stored output is in `examples/out_*.txt`.
+
+| script | what it shows |
+|---|---|
+| `run_2d.py`, `run_3d.py`, `run_18.py` | critical points of the standard approximations in 2D and 3D, the 18-site approximation |
+| `run_2d_strip.py`, `run_chain_strips.py`, `run_trajectory.py` | strips 2×n and chains of approximations |
+| `run_plaquette_start.py` | closed-form 2×2 solution as a start: chain, plaquette spread and cold start compared |
+| `run_full_newton.py`, `run_natural_vs_newton.py` | the three solution methods compared |
+| `run_verbose_demo.py`, `bench.py` | progress output; timing of the kernels |
+| `run_scaling_strips.py`, `run_corrlen_strips.py`, `run_kink_locus_strips.py` | approach of strips 2×n to the exact solution: critical points, correlation length, caloric curve |
+| `run_eta_scaling_strips.py`, `run_phenrg_strips.py`, `run_phenrg_eta_strips.py`, `run_response_strips.py` | scaling of effective fields and correlation functions, phenomenological renormalization, response matrix |
+| `run_degeneracy_strips.py`, `run_degeneracy_newton.py`, `run_degeneracy_2x3_iterations.py`, `run_isotherm_branch.py` | loss of the solution inside the binodal (Fig. 4b of Russ. J. Phys. Chem. A 97, 947) |
+| `run_planes3d*.py`, `run_cubes_*.py`, `run_chain_tetra4.py` | larger sets of basic clusters on the simple cubic lattice |
+| `triangular/` | triangular lattice: critical points of compact sets and of strips of one orientation (`run_tc_*.py`), families grown from the hexagon (`run_hexagon_family.py`), starting points (`run_triangle_start.py`, `run_single_chain.py`), walks along the isotherm (`run_isotherm_*.py`), sets that fail (`run_failures*.py`); several scripts take the set name or size as an argument, see their first lines |
+| `paper/` | scripts and stored output behind the tables of the paper on the universal solver: strips 2×n at the exact critical point up to 2×11, compact shapes against strips, the 4×4 square, critical points and magnetization of the 20- and 23-site sets on the simple cubic lattice |
+
+## Tests
+
+    pytest -q
+
+49 tests with the compiled kernel, 28 without it (the kernel-dependent tests run once per kernel),
+about half a minute to two minutes: the triangular lattice (symmetry group D6, shapes, critical points against the
+exact solution; `tests/test_triangular.py`), critical points in 2D (2×2, star + 2×2, 3×3, 3×4 without corners,
+4×4 without corners) and in 3D (pair, square, cube, star + cube, compared with Table I of
+A. Pelizzola, cond-mat/9910294), symmetry groups, Möbius coefficients, agreement of the kernels,
+of the solution methods and of the closed-form 2×2 solution with the iterative one.
+
+## Repository layout
+
+| path | contents |
+|---|---|
+| `cvm_bulk/lattice.py` | lattice of any dimension: groups, canonical form, Möbius formula, sum rules, types |
+| `cvm_bulk/shapes.py` | cluster shapes |
+| `cvm_bulk/solver.py` | class `CVM`, `critical_point`, `solve_ok` |
+| `cvm_bulk/chain.py` | chains of approximations: `default_trajectory`, `solve_along` |
+| `cvm_bulk/plaquette.py` | closed-form solution of the 2×2 approximation |
+| `cvm_bulk/kernel.py` | numpy kernel and the wrapper of the compiled library |
+| `cvm_bulk/progress.py`, `cvm_bulk/exact.py` | progress output; exact reference values |
+| `native/` | kernel sources (Fortran and C) and the build script |
+| `examples/`, `tests/` | example scripts with stored output; regression tests |
+
+## Notation
+
+`beta` means βJ (K = J/kT), the field `h` is in units of J, `m` is the magnetization per site
+(density of the lattice gas θ = (1 + m)/2). A site is `(row, column)` in 2D and `(x, y, z)` in 3D.
+`xi` are the correlation functions ⟨σ…σ⟩ of all subclusters, one per symmetry type; cluster
+probabilities are their Hadamard transform. Strips 2×n are taken in one orientation with types
+by D4; `symmetrize=True` adds the second orientation and gives a different approximation.
+
+## Status and limitations
+
+- Nearest-neighbour Ising model with J = 1 on the square, triangular and simple cubic lattices only.
+- The closed-form start exists only for the 2×2 approximation on the square lattice.
+- `method="full"` needs 8m² bytes for m unknowns: the 2×8 strip in full, the 2×9 strip only
+  for symmetric states.
+- Docstrings, comments and messages in the code are in Russian.
+
+## Questions
+
+The author is glad to explain any detail privately: karaul@gmail.com.
+
+## License
+
+MIT, see `LICENSE`. If you use the code, please cite it as described in `CITATION.cff`.

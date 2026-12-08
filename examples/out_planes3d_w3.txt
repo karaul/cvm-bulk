@@ -1,0 +1,45 @@
+=== 2D: K1 + square, weight 1: unknowns = 11, sum rules (1, 2, 1) (lattice (1, 2, 1)), tables 0.0 s, engine native (c)
+    s/k = +1 S[5] +1 S[4] -4 S[3] +2 S[2]
+    K = 0.30, h = 0: beta f = -0.7905404312  <ss> = 0.351904  max|R| = 9e-16
+    K_c = 0.419035; deviation from 0.44069: 4.91%  (0.0 s)
+=== 2D: K1 + square, weight 2: unknowns = 11, sum rules (1, 2, 2) (lattice (1, 2, 1)), tables 0.0 s, engine native (c)
+    s/k = +1 S[5] +2 S[4] -8 S[3] +6 S[2] +2 S[2] -4 S[1]
+    K = 0.30, h = 0: beta f = -0.7818513198  <ss> = 0.291547  max|R| = 1e-12
+    K_c = 0.346713; deviation from 0.44069: 21.32%  (0.0 s)
+=== 3D: star + cube, weight 3: unknowns = 33, sum rules (1, 3, 3) (lattice (1, 3, 3)), tables 0.9 s, engine native (c)
+    s/k = +3 S[8] +1 S[7] -15 S[4] -24 S[4] +60 S[3] -27 S[2]
+    K = 0.15, h = 0: beta f = -0.7283720568  <ss> = 0.163262  max|R| = 7e-12
+    K = 0.18, h = 0: beta f = -0.7448095519  <ss> = 0.202392  max|R| = 3e-12
+      beta = 0.1500: h/m = +1.546176
+      beta = 0.1550: h/m = +1.361277
+      beta = 0.1600: h/m = +1.189834
+      beta = 0.1650: h/m = +1.030592
+      beta = 0.1700: h/m = +0.882433
+      beta = 0.1750: h/m = +0.744354
+      beta = 0.1800: h/m = +0.615449
+      beta = 0.1850: h/m = +0.494894
+      beta = 0.1900: h/m = +0.381924
+      beta = 0.1950: h/m = +0.275821
+      beta = 0.2000: h/m = +0.175883
+      beta = 0.2050: h/m = +0.081388
+      beta = 0.2100: h/m = -0.008494
+    K_c = 0.209518; deviation from 0.22165: 5.47%  (0.0 s)
+=== 3D: three planes + cube, weight 2: unknowns = 12802, sum rules (1, 3, 3) (lattice (1, 3, 3)), tables 60.5 s, engine native (c)
+    s/k = +1 S[19] -3 S[10] -6 S[8] +2 S[8] -16 S[7] +12 S[6] +24 S[6] +24 S[6] +4 S[6] -48 S[5] -8 S[5] -24 S[5] +9 S[4] +8 S[4] +24 S[4] +24 S[4] +6 S[4] +2 S[4] -24 S[3] -24 S[3] -8 S[3] +12 S[2] +12 S[2] +4 S[2] -8 S[1]
+    K = 0.15, h = 0: beta f = -0.7285410890  <ss> = 0.165995  max|R| = 9e-12
+    K = 0.18, h = 0: beta f = -0.7454774754  <ss> = 0.212092  max|R| = 4e-14
+      beta = 0.1700: h/m = +0.908221
+      beta = 0.1750: h/m = +0.775489
+      beta = 0.1800: h/m = +0.652933
+      beta = 0.1850: h/m = +0.539917
+      beta = 0.1900: h/m = +0.435932
+      beta = 0.1950: h/m = +0.340620
+      beta = 0.2000: h/m = +0.253855
+      beta = 0.2050: h/m = +0.175951
+    no critical point: paramagnetic branch followed to K = 0.205 (h/m = 0.1760), lost at K = 0.21000000000000005  (58.5 s)
+=== 3D: three planes + cube, weight 3: unknowns = 12802, sum rules (1, 3, 3) (lattice (1, 3, 3)), tables 59.6 s, engine native (c)
+    s/k = +1 S[19] -3 S[10] -6 S[8] +3 S[8] -24 S[7] +12 S[6] +36 S[6] +36 S[6] +8 S[6] -72 S[5] -16 S[5] -48 S[5] +15 S[4] +16 S[4] +48 S[4] +48 S[4] +12 S[4] +4 S[4] -48 S[3] -48 S[3] -16 S[3] +24 S[2] +24 S[2] +8 S[2] -16 S[1]
+    K = 0.15, h = 0: beta f = -0.7285368585  <ss> = 0.165899  max|R| = 3e-14
+    K = 0.18, h = 0: beta f = -0.7454469700  <ss> = 0.211431  max|R| = 7e-12
+    (для веса 3 проход от K = 0.17 не стартует; повтор от K = 0.10 - в файле out_planes3d_w3_cube3.txt:
+     ветвь при малой фиксированной намагниченности прослежена до K = 0.166, h/m = 1.02, потеряна при K = 0.167)

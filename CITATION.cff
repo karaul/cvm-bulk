@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the articles below."
+title: "cvm-bulk: cluster variation method for the homogeneous phase on the square, triangular and simple cubic lattices"
+version: 0.4.0
+license: MIT
+repository-code: "https://github.com/karaul/cvm-bulk"
+authors:
+  - family-names: Votyakov
+    given-names: E. V.
+references:
+  - type: article
+    title: "A Simple Highly Accurate Algebraic Model of Phase Transitions on Square, Hexagonal, and Triangular Flat Faces"
+    authors:
+      - family-names: Votyakov
+        given-names: E. V.
+      - family-names: Tovbin
+        given-names: Yu. K.
+    journal: "Russian Journal of Physical Chemistry A"
+    volume: 97
+    start: 1089
+    year: 2023
+    doi: 10.1134/S0036024423060298
+  - type: article
+    title: "Metastable States of a Fluid Inside a Binodal in the Context of Cluster Variation"
+    authors:
+      - family-names: Votyakov
+        given-names: E. V.
+      - family-names: Tovbin
+        given-names: Yu. K.
+    journal: "Russian Journal of Physical Chemistry A"
+    volume: 97
+    start: 947
+    year: 2023
+    doi: 10.1134/S003602442305028X
+  - type: software
+    title: "cvm-plaquette: closed-form solution of the 2x2 (ring) cluster variation approximation"
+    authors:
+      - family-names: Votyakov
+        given-names: E. V.
+    repository-code: "https://github.com/karaul/cvm-plaquette"
+    notes: "Source of cvm_bulk/plaquette.py; described in arXiv:2612.06364"

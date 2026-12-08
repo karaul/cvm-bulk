@@ -1,0 +1,292 @@
+=== two crossed 3x3 planes alone: basic clusters with orientations = 3, unknowns = 2550, sum rules (1, 3, 3) (lattice (1, 3, 3)), tables 15.3 s, engine native (c)
+    s/k = +3 S[15] -3 S[11] -3 S[10] +1 S[7] -6 S[6] +12 S[4] +3 S[4] +6 S[4] -12 S[2] -6 S[2] -8 S[2] +16 S[1]
+    15 sites, 3 orientation(s), a = 1:
+        z = 0:
+        .o.
+        .o.
+        .o.
+        z = 1:
+        ooo
+        ooo
+        ooo
+        z = 2:
+        .o.
+        .o.
+        .o.
+    11 sites, 3 orientation(s), a = -1:
+        z = 0:
+        ...
+        .o.
+        ...
+        z = 1:
+        ooo
+        ooo
+        ooo
+        z = 2:
+        ...
+        .o.
+        ...
+    10 sites, 3 orientation(s), a = -1:
+        z = 0:
+        .o.
+        .o.
+        z = 1:
+        ooo
+        ooo
+        z = 2:
+        .o.
+        .o.
+    7 sites, 1 orientation(s), a = 1:
+        z = 0:
+        ...
+        .o.
+        ...
+        z = 1:
+        .o.
+        ooo
+        .o.
+        z = 2:
+        ...
+        .o.
+        ...
+    6 sites, 6 orientation(s), a = -1:
+        z = 0:
+        .o
+        o.
+        z = 1:
+        .o
+        o.
+        z = 2:
+        .o
+        o.
+    4 sites, 12 orientation(s), a = 1:
+        z = 0:
+        ..
+        o.
+        z = 1:
+        .o
+        o.
+        z = 2:
+        ..
+        o.
+    4 sites, 3 orientation(s), a = 1:
+        z = 0:
+        oo
+        z = 1:
+        oo
+    4 sites, 6 orientation(s), a = 1:
+        z = 0:
+        .o
+        o.
+        z = 1:
+        .o
+        o.
+    2 sites, 3 orientation(s), a = -4:
+        z = 0:
+        o
+        z = 1:
+        o
+    2 sites, 6 orientation(s), a = -1:
+        z = 0:
+        o.
+        z = 1:
+        .o
+    2 sites, 4 orientation(s), a = -2:
+        z = 0:
+        ..
+        o.
+        z = 1:
+        .o
+        ..
+    1 sites, 1 orientation(s), a = 16:
+        z = 0:
+        o
+    K = 0.10, h = 0: beta f = -0.7084474264  <ss> = 0.104197  max|R| = 5e-15
+    K = 0.15, h = 0: beta f = -0.7286525575  <ss> = 0.168078  max|R| = 8e-15
+    K = 0.20, h = 0: no solution
+    no critical point: paramagnetic branch followed to K = 0.17500000000000007, lost at K = 0.18000000000000008  (35.9 s)
+=== cube + two crossed 3x3 planes: basic clusters with orientations = 4, unknowns = 2556, sum rules (1, 3, 3) (lattice (1, 3, 3)), tables 31.8 s, engine native (c)
+    s/k = +3 S[15] -3 S[11] -3 S[10] +1 S[8] +1 S[7] -6 S[6] -12 S[6] +24 S[5] +12 S[4] -3 S[4] -8 S[4] +12 S[4] -24 S[3] +6 S[2]
+    15 sites, 3 orientation(s), a = 1:
+        z = 0:
+        .o.
+        .o.
+        .o.
+        z = 1:
+        ooo
+        ooo
+        ooo
+        z = 2:
+        .o.
+        .o.
+        .o.
+    11 sites, 3 orientation(s), a = -1:
+        z = 0:
+        ...
+        .o.
+        ...
+        z = 1:
+        ooo
+        ooo
+        ooo
+        z = 2:
+        ...
+        .o.
+        ...
+    10 sites, 3 orientation(s), a = -1:
+        z = 0:
+        .o.
+        .o.
+        z = 1:
+        ooo
+        ooo
+        z = 2:
+        .o.
+        .o.
+    8 sites, 1 orientation(s), a = 1:
+        z = 0:
+        oo
+        oo
+        z = 1:
+        oo
+        oo
+    7 sites, 1 orientation(s), a = 1:
+        z = 0:
+        ...
+        .o.
+        ...
+        z = 1:
+        .o.
+        ooo
+        .o.
+        z = 2:
+        ...
+        .o.
+        ...
+    6 sites, 6 orientation(s), a = -1:
+        z = 0:
+        .o
+        o.
+        z = 1:
+        .o
+        o.
+        z = 2:
+        .o
+        o.
+    6 sites, 12 orientation(s), a = -1:
+        z = 0:
+        o.
+        oo
+        z = 1:
+        o.
+        oo
+    5 sites, 24 orientation(s), a = 1:
+        z = 0:
+        o.
+        oo
+        z = 1:
+        ..
+        oo
+    4 sites, 12 orientation(s), a = 1:
+        z = 0:
+        ..
+        o.
+        z = 1:
+        .o
+        o.
+        z = 2:
+        ..
+        o.
+    4 sites, 3 orientation(s), a = -1:
+        z = 0:
+        oo
+        z = 1:
+        oo
+    4 sites, 8 orientation(s), a = -1:
+        z = 0:
+        o.
+        oo
+        z = 1:
+        ..
+        o.
+    4 sites, 6 orientation(s), a = 2:
+        z = 0:
+        .o
+        o.
+        z = 1:
+        .o
+        o.
+    3 sites, 24 orientation(s), a = -1:
+        z = 0:
+        .o
+        o.
+        z = 1:
+        ..
+        o.
+    2 sites, 6 orientation(s), a = 1:
+        z = 0:
+        o.
+        z = 1:
+        .o
+    K = 0.10, h = 0: beta f = -0.7084420733  <ss> = 0.104079  max|R| = 4e-15
+    K = 0.15, h = 0: beta f = -0.7285541666  <ss> = 0.166303  max|R| = 1e-14
+    K = 0.20, h = 0: no solution
+    no critical point: paramagnetic branch followed to K = 0.19000000000000003, lost at K = 0.19500000000000003  (70.4 s)
+=== star + cube (reference): basic clusters with orientations = 2, unknowns = 33, sum rules (1, 3, 3) (lattice (1, 3, 3)), tables 0.9 s, engine native (c)
+    s/k = +1 S[8] +1 S[7] -3 S[4] -8 S[4] +12 S[3] -3 S[2]
+    8 sites, 1 orientation(s), a = 1:
+        z = 0:
+        oo
+        oo
+        z = 1:
+        oo
+        oo
+    7 sites, 1 orientation(s), a = 1:
+        z = 0:
+        ...
+        .o.
+        ...
+        z = 1:
+        .o.
+        ooo
+        .o.
+        z = 2:
+        ...
+        .o.
+        ...
+    4 sites, 3 orientation(s), a = -1:
+        z = 0:
+        oo
+        z = 1:
+        oo
+    4 sites, 8 orientation(s), a = -1:
+        z = 0:
+        o.
+        oo
+        z = 1:
+        ..
+        o.
+    3 sites, 12 orientation(s), a = 1:
+        z = 0:
+        oo
+        z = 1:
+        o.
+    2 sites, 3 orientation(s), a = -1:
+        z = 0:
+        o
+        z = 1:
+        o
+    K = 0.10, h = 0: beta f = -0.7084418783  <ss> = 0.104073  max|R| = 5e-15
+    K = 0.15, h = 0: beta f = -0.7285437884  <ss> = 0.166048  max|R| = 1e-13
+    K = 0.20, h = 0: beta f = -0.7593458056  <ss> = 0.251129  max|R| = 4e-15
+    K_c = 0.218638; deviation from 0.22165: 1.36%  (1.7 s)
+    ordered K = 0.23: m = 0.552885, beta f = -0.7879167071, max|R| = 9e-14
+    ordered K = 0.25: m = 0.751181, beta f = -0.8214028924, max|R| = 8e-14
+
+--- дополнительная диагностика (h = 0) ---
+beta f:      cube            star+cube       18-point        cube+planes     planes alone
+K = 0.10:   -0.7084418392   -0.7084418783   -0.7084418916   -0.7084420733   -0.7084474264
+K = 0.15:   -0.7285423372   -0.7285437884   -0.7285449641   -0.7285541666   -0.7286525575
+K = 0.18:   -0.7454814536   -0.7454902308   -0.7455013874   -0.7455914751   no solution
+planes alone:  paramagnetic branch (step 0.001) followed to K = 0.179, lost at K = 0.180
+cube + planes: paramagnetic branch (step 0.001) followed to K = 0.190, lost at K = 0.191

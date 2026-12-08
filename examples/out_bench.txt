@@ -1,0 +1,9 @@
+=== cross 4x4 (2D, 12 sites): unknowns = 515, configurations in all clusters = 4576, tables 0.1 s
+   numpy           : pass     0.86 ms; solve    0.69 s (19 Newton steps, 746 CG passes), m = 0.0000000, max|R| = 1e-13, max|xi - xi_numpy| = 0.0e+00
+   native (c)      : pass     0.12 ms; solve    0.06 s (19 Newton steps, 746 CG passes), m = 0.0000000, max|R| = 2e-13, max|xi - xi_numpy| = 3.8e-13
+=== 4x4 minus 2 corners, both (2D, 14 sites): unknowns = 3303, configurations in all clusters = 23808, tables 0.6 s
+   numpy           : pass     3.39 ms; solve    6.64 s (21 Newton steps, 2174 CG passes), m = 0.0000000, max|R| = 6e-12, max|xi - xi_numpy| = 0.0e+00
+   native (c)      : pass     0.37 ms; solve    0.80 s (22 Newton steps, 2356 CG passes), m = 0.0000000, max|R| = 5e-12, max|xi - xi_numpy| = 7.1e-13
+=== 3x3x2 (3D, 18 sites): unknowns = 17153, configurations in all clusters = 267088, tables 0.7 s
+   numpy           : pass    67.11 ms; solve   54.30 s (15 Newton steps, 844 CG passes), m = 0.6572405, max|R| = 1e-12, max|xi - xi_numpy| = 0.0e+00
+   native (c)      : pass     9.06 ms; solve    7.44 s (15 Newton steps, 848 CG passes), m = 0.6572405, max|R| = 1e-12, max|xi - xi_numpy| = 9.7e-15

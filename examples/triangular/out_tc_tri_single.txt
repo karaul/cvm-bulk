@@ -1,0 +1,37 @@
+group of the triangle: 6 operations
+
+=== tri(2), one orientation: 3 sites, 3 unknowns, invariant True, sum rules (1, 3, 1)
+  entropy: +1x1 S[3]  -2x1 S[1]
+  zero of the inverse susceptibility: beta_c = 0.211824 (-22.88% of exact)  [0s]
+  beta 0.24: reaches h = 0, m = 0.67731647   exact 0.00000000  [0s]
+  beta 0.26: reaches h = 0, m = 0.79535661   exact 0.00000000  [0s]
+  beta 0.28: reaches h = 0, m = 0.86221564   exact 0.73105165  [0s]
+  beta 0.3: reaches h = 0, m = 0.90381340   exact 0.86959604  [0s]
+  beta 0.35: reaches h = 0, m = 0.95694476   exact 0.95250046  [0s]
+
+=== tri(3), one orientation: 6 sites, 17 unknowns, invariant True, sum rules (1, 3, 2)
+  entropy: +1x1 S[6]  -2x1 S[3]  +1x1 S[1]
+  zero of the inverse susceptibility: beta_c = 0.255413 (-7.01% of exact)  [0s]
+  beta 0.24: reaches h = 0, m = 0.00000000   exact 0.00000000  [0s]
+  beta 0.26: reaches h = 0, m = 0.48037303   exact 0.00000000  [0s]
+  beta 0.28: reaches h = 0, m = 0.78897870   exact 0.73105165  [0s]
+  beta 0.3: reaches h = 0, m = 0.87619896   exact 0.86959604  [0s]
+  beta 0.35: reaches h = 0, m = 0.95277033   exact 0.95250046  [0s]
+
+=== tri(4), one orientation: 10 sites, 187 unknowns, invariant True, sum rules (1, 3, 2)
+  entropy: +1x1 S[10]  -2x1 S[6]  +1x1 S[3]
+  zero of the inverse susceptibility: beta_c = 0.264107 (-3.84% of exact)  [1s]
+  beta 0.24: reaches h = 0, m = 0.00000000   exact 0.00000000  [1s]
+  beta 0.26: reaches h = 0, m = 0.00000000   exact 0.00000000  [1s]
+  beta 0.28: reaches h = 0, m = 0.75798458   exact 0.73105165  [1s]
+  beta 0.3: reaches h = 0, m = 0.87084418   exact 0.86959604  [1s]
+  beta 0.35: reaches h = 0, m = 0.95251521   exact 0.95250046  [2s]
+
+=== tri(5), one orientation: 15 sites, 5395 unknowns, invariant True, sum rules (1, 3, 2)
+  entropy: +1x1 S[15]  -2x1 S[10]  +1x1 S[6]
+  zero of the inverse susceptibility: beta_c = 0.267527 (-2.59% of exact)  [6s]
+  beta 0.24: reaches h = 0, m = 0.00000000   exact 0.00000000  [11s]
+  beta 0.26: reaches h = 0, m = -0.00000000   exact 0.00000000  [17s]
+  beta 0.28: reaches h = 0, m = 0.74538237   exact 0.73105165  [26s]
+  beta 0.3: reaches h = 0, m = 0.86988384   exact 0.86959604  [41s]
+  beta 0.35: reaches h = 0, m = 0.95250140   exact 0.95250046  [207s]

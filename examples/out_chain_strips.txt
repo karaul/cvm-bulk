@@ -1,0 +1,9 @@
+strips 2xn, beta J = 0.5, h = 0; exact magnetization 0.91131938
+2x2: unknowns 5, m = 0.91345597, beta f = -1.0257479116; start: field descent; Newton 4, CG 11, max|R| 7e-12; cold start (Newton, CG): (11, 27); 0.0 s
+2x3: unknowns 19, m = 0.91202031, beta f = -1.0257826234; chain start m = 0.9134560, admixture 0.0e+00, |xi0 - xi|max = 2.0e-03; Newton 5, CG 49, max|R| 8e-14; cold start (Newton, CG): (14, 112); 0.0 s
+2x4: unknowns 62, m = 0.91155845, beta f = -1.0257902569; chain start m = 0.9120203, admixture 0.0e+00, |xi0 - xi|max = 6.1e-04; Newton 4, CG 118, max|R| 4e-11; cold start (Newton, CG): (16, 301); 0.0 s
+2x5: unknowns 226, m = 0.91140642, beta f = -1.0257920949; chain start m = 0.9115584, admixture 0.0e+00, |xi0 - xi|max = 2.0e-04; Newton 4, CG 310, max|R| 2e-11; cold start (Newton, CG): (18, 1062); 0.1 s
+2x6: unknowns 830, m = 0.91135316, beta f = -1.0257925894; chain start m = 0.9114064, admixture 0.0e+00, |xi0 - xi|max = 7.0e-05; Newton 4, CG 556, max|R| 1e-11; cold start (Newton, CG): (20, 3073); 0.4 s
+2x7: unknowns 3214, m = 0.91133322, beta f = -1.0257927371; chain start m = 0.9113532, admixture 0.0e+00, |xi0 - xi|max = 2.7e-05; Newton 4, CG 850, max|R| 5e-10; cold start (Newton, CG): failed; 0.3 s
+2x8: unknowns 12542, m = 0.91132530, beta f = -1.0257927854; chain start m = 0.9113332, admixture 0.0e+00, |xi0 - xi|max = 1.1e-05; Newton 5, CG 1783, max|R| 8e-10; cold start (Newton, CG): failed; 3.3 s
+2x9: unknowns 49726, m = 0.91132200, beta f = -1.0257928023; chain start m = 0.9113253, admixture 0.0e+00, |xi0 - xi|max = 4.6e-06; Newton 3, CG 1942, max|R| 1e-08; cold start (Newton, CG): None; 47.6 s

@@ -1,0 +1,17 @@
+engine: numpy; critical point by bisection to width 1e-06
+--- single points (cold start): passes and seconds, Newton-Krylov / natural iteration
+2x2  (   5 unknowns):  [beta J = 0.30, h = 0] Newton 11 passes 0.00 s / natural 49 steps 0.01 s, max|R| 1e-10, |dxi| 7e-11;  [beta J = 0.40, m = 1e-4] Newton 16 passes 0.00 s / natural 77 steps 0.01 s, max|R| 8e-11, |dxi| 1e-10;
+2x3  (  19 unknowns):  [beta J = 0.30, h = 0] Newton 33 passes 0.01 s / natural 93 steps 0.02 s, max|R| 8e-11, |dxi| 7e-11;  [beta J = 0.40, m = 1e-4] Newton 50 passes 0.01 s / natural 144 steps 0.04 s, max|R| 9e-11, |dxi| 2e-10;
+2x4  (  62 unknowns):  [beta J = 0.30, h = 0] Newton 57 passes 0.02 s / natural 135 steps 0.04 s, max|R| 9e-11, |dxi| 9e-11;  [beta J = 0.40, m = 1e-4] Newton 77 passes 0.03 s / natural 268 steps 0.09 s, max|R| 9e-11, |dxi| 3e-10;
+2x5  ( 226 unknowns):  [beta J = 0.30, h = 0] Newton 72 passes 0.04 s / natural 178 steps 0.10 s, max|R| 9e-11, |dxi| 1e-10;  [beta J = 0.40, m = 1e-4] Newton 136 passes 0.11 s / natural 550 steps 0.39 s, max|R| 1e-10, |dxi| 5e-10;
+3x3  (  85 unknowns):  [beta J = 0.30, h = 0] Newton 65 passes 0.02 s / natural 205 steps 0.06 s, max|R| 9e-11, |dxi| 7e-11;  [beta J = 0.40, m = 1e-4] Newton 121 passes 0.03 s / natural 1326 steps 0.36 s, max|R| 1e-10, |dxi| 3e-10;
+2x6  ( 830 unknowns):  [beta J = 0.30, h = 0] Newton 115 passes 0.15 s / natural 221 steps 0.35 s, max|R| 9e-11, |dxi| 1e-10;  [beta J = 0.40, m = 1e-4] Newton 208 passes 0.33 s / natural 4803 steps 6.77 s, max|R| 1e-10, |dxi| 7e-10;
+3x4  ( 898 unknowns):  [beta J = 0.30, h = 0] Newton 139 passes 0.19 s / natural 386 steps 0.57 s, max|R| 9e-11, |dxi| 8e-11;  [beta J = 0.40, m = 1e-4] Newton 297 passes 0.40 s / natural 2573 steps 3.19 s, max|R| 1e-10, |dxi| 4e-10;
+--- critical point: beta_c, solved points, passes, seconds
+2x2 :  newton: beta_c = 0.412258, 19 points, 120 passes, 0.04 s;  natural: beta_c = 0.412258, 19 points, 1101 passes, 0.26 s;
+2x3 :  newton: beta_c = 0.420843, 20 points, 529 passes, 0.22 s;  natural: beta_c = 0.420843, 20 points, 2558 passes, 0.99 s;
+2x4 :  newton: beta_c = 0.425464, 20 points, 1049 passes, 0.57 s;  natural: beta_c = 0.425464, 20 points, 5871 passes, 2.62 s;
+2x5 :  newton: beta_c = 0.428341, 20 points, 1764 passes, 1.01 s;  natural: beta_c = 0.428341, 20 points, 15979 passes, 9.49 s;
+3x3 :  newton: beta_c = 0.426203, 20 points, 1496 passes, 0.65 s;  natural: beta_c = 0.426203, 20 points, 33429 passes, 14.18 s;
+2x6 :  newton: beta_c = 0.430298, 21 points, 2932 passes, 2.96 s;  natural: stopped after 13 minutes without finishing (2x6; 3x4 was not started)
+3x4 :  newton: beta_c = 0.429159, 20 points, 3744 passes, 3.45 s;  natural: stopped after 13 minutes without finishing (2x6; 3x4 was not started)

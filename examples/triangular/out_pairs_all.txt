@@ -1,0 +1,194 @@
+===== out_pairs.txt =====
+
+2x3 + tri(3): basics 8, unknowns 26, engine native (c), sum rules (1, 3, 2)
+  entropy: +1x6 S[6: \tricluster{0/0,0/1,0/2,1/0,1/1,1/2}]  +1x2 S[6: \tricluster{0/0,0/1,0/2,1/1,1/2,2/2}]  -2x6 S[5: \tricluster{0/0,0/1,0/2,1/1,1/2}]  +1x3 S[4: \tricluster{0/0,0/1,1/0,1/1}]  -1x3 S[3: \tricluster{0/0,0/1,0/2}]  +2x3 S[2: \tricluster{0/0,0/1}]  -2x1 S[1: \tricluster{0/0}]
+  no critical point: (0.22000000000000006, np.float64(0.31365049863023164), 0.23000000000000007)
+
+hexagon: basics 1, unknowns 22, engine native (c), sum rules (1, 3, 2)
+  entropy: +1x1 S[7: \tricluster{0/0,0/1,1/0,1/1,1/2,2/1,2/2}]  -1x3 S[4: \tricluster{0/0,0/1,1/0,1/1}]  +1x2 S[3: \tricluster{0/0,0/1,1/1}]
+  beta_c = 0.263500586  (-4.06% of exact); solutions on both sides, h changes sign: True
+  beta 0.2: symmetric beta f = -0.7756604299, <ss> = 0.32954680
+  beta 0.25: symmetric beta f = -0.8368605647, <ss> = 0.49831188
+  beta 0.28: ordered m = 0.76020417 (exact 0.73105165), beta f = -0.8906115316
+  beta 0.3: ordered m = 0.87108166 (exact 0.86959604), beta f = -0.9369642992
+  beta 0.35: ordered m = 0.95252033 (exact 0.95250046), beta f = -1.0680972471
+  full Newton at beta_c - 0.005: converged True, positive definite True
+
+2x3 + hexagon: basics 7, unknowns 32, engine native (c), sum rules (1, 3, 2)
+  entropy: +1x1 S[7: \tricluster{0/0,0/1,1/0,1/1,1/2,2/1,2/2}]  +1x6 S[6: \tricluster{0/0,0/1,0/2,1/0,1/1,1/2}]  -2x6 S[5: \tricluster{0/0,0/1,0/2,1/1,1/2}]  +1x3 S[4: \tricluster{0/0,0/1,1/0,1/1}]  +1x2 S[3: \tricluster{0/0,0/1,1/1}]
+  beta_c = 0.263437500  (-4.08% of exact); solutions on both sides, h changes sign: True
+  beta 0.2: symmetric beta f = -0.7756604299, <ss> = 0.32954680
+  beta 0.25: symmetric beta f = -0.8368605647, <ss> = 0.49831188
+  beta 0.28: ordered no solution
+  beta 0.3: ordered no solution
+  beta 0.35: ordered no solution
+  full Newton at beta_c - 0.005: converged True, positive definite True
+
+tri(3) + hexagon: basics 3, unknowns 26, engine native (c), sum rules (1, 3, 2)
+  entropy: +1x1 S[7: \tricluster{0/0,0/1,1/0,1/1,1/2,2/1,2/2}]  +1x2 S[6: \tricluster{0/0,0/1,0/2,1/1,1/2,2/2}]  -1x6 S[5: \tricluster{0/0,0/1,0/2,1/1,1/2}]  +1x3 S[4: \tricluster{0/0,0/1,1/0,1/1}]
+  beta_c = 0.264907013  (-3.55% of exact); solutions on both sides, h changes sign: True
+  beta 0.2: symmetric beta f = -0.7756686215, <ss> = 0.32970420
+  beta 0.25: symmetric beta f = -0.8369816329, <ss> = 0.50036402
+  beta 0.28: ordered no solution
+  beta 0.3: ordered no solution
+  beta 0.35: ordered no solution
+  full Newton at beta_c - 0.005: converged True, positive definite True
+
+2x3 + tri(3) + hexagon: basics 9, unknowns 36, engine native (c), sum rules (1, 3, 2)
+  entropy: +1x1 S[7: \tricluster{0/0,0/1,1/0,1/1,1/2,2/1,2/2}]  +1x6 S[6: \tricluster{0/0,0/1,0/2,1/0,1/1,1/2}]  +1x2 S[6: \tricluster{0/0,0/1,0/2,1/1,1/2,2/2}]  -3x6 S[5: \tricluster{0/0,0/1,0/2,1/1,1/2}]  +3x3 S[4: \tricluster{0/0,0/1,1/0,1/1}]
+  beta_c = 0.264907014  (-3.55% of exact); solutions on both sides, h changes sign: True
+  beta 0.2: symmetric beta f = -0.7756686215, <ss> = 0.32970420
+  beta 0.25: symmetric beta f = -0.8369816329, <ss> = 0.50036402
+  beta 0.28: ordered no solution
+  beta 0.3: ordered no solution
+  beta 0.35: ordered no solution
+  full Newton at beta_c - 0.005: converged True, positive definite True
+
+===== out_pairs_check.txt =====
+
+tri(3): 16 unknowns; scan up reaches beta = 0.26, scan down reaches beta = 0.23
+  largest step of <ss> going up:   0.1520 at beta = 0.23
+  largest step of <ss> going down: 0.0186 at beta = 0.23
+  beta    up: <ss>  beta f        m     | down: <ss>  beta f        m     | min theta (down)
+  0.215   0.40315 -0.79320016 +0.0e+00 |    -                          | nan
+  0.220   0.43036 -0.79944389 +0.0e+00 |    -                          | nan
+  0.224   0.45841 -0.80476831 +0.0e+00 |    -                          | nan
+  0.226   0.47682 -0.80757178 +0.0e+00 |    -                          | nan
+  0.228   0.50244 -0.81050393 +0.0e+00 |    -                          | nan
+  0.229   0.52295 -0.81203946 +0.0e+00 |    -                          | nan
+  0.230   0.67498 -0.81383637 +0.0e+00 | 0.67498 -0.81383637 +0.0e+00 | 1.5e-03
+  0.232   0.70619 -0.81799240 +0.0e+00 | 0.70619 -0.81799240 +0.0e+00 | 1.3e-03
+  0.236   0.73783 -0.82667509 +0.0e+00 | 0.73783 -0.82667509 +0.0e+00 | 9.7e-04
+  0.240   0.75814 -0.83565759 +0.0e+00 | 0.75814 -0.83565759 +0.0e+00 | 7.9e-04
+  0.260   0.81235 -0.88300878 +0.0e+00 | 0.81235 -0.88300878 +0.0e+00 | 3.6e-04
+  the two scans coincide: one solution, no hysteresis on this grid
+
+2x3: 22 unknowns; scan up reaches beta = 0.26, scan down reaches beta = 0.2
+  largest step of <ss> going up:   0.0300 at beta = 0.239
+  largest step of <ss> going down: 0.0300 at beta = 0.238
+  beta    up: <ss>  beta f        m     | down: <ss>  beta f        m     | min theta (down)
+  0.215   0.40006 -0.79310436 +0.0e+00 | 0.40006 -0.79310436 +0.0e+00 | 2.4e-03
+  0.220   0.42454 -0.79928408 +0.0e+00 | 0.42454 -0.79928408 +0.0e+00 | 2.2e-03
+  0.224   0.44754 -0.80451281 +0.0e+00 | 0.44754 -0.80451281 +0.0e+00 | 2.0e-03
+  0.226   0.46072 -0.80723692 +0.0e+00 | 0.46072 -0.80723692 +0.0e+00 | 1.9e-03
+  0.228   0.47548 -0.81004462 +0.0e+00 | 0.47548 -0.81004462 +0.0e+00 | 1.9e-03
+  0.229   0.48364 -0.81148315 +0.0e+00 | 0.48364 -0.81148315 +0.0e+00 | 1.8e-03
+  0.230   0.49244 -0.81294708 +0.0e+00 | 0.49244 -0.81294708 +0.0e+00 | 1.8e-03
+  0.232   0.51263 -0.81596028 +0.0e+00 | 0.51263 -0.81596028 +0.0e+00 | 1.7e-03
+  0.236   0.57309 -0.82243592 +0.0e+00 | 0.57309 -0.82243592 +0.0e+00 | 1.5e-03
+  0.240   0.68209 -0.82994717 +0.0e+00 | 0.68209 -0.82994717 +0.0e+00 | 9.7e-04
+  0.260   0.82153 -0.87690394 +0.0e+00 | 0.82153 -0.87690394 +0.0e+00 | 1.1e-04
+  the two scans coincide: one solution, no hysteresis on this grid
+
+2x3 + tri(3): 26 unknowns; scan up reaches beta = 0.26, scan down reaches beta = 0.2
+  largest step of <ss> going up:   0.1520 at beta = 0.23
+  largest step of <ss> going down: 0.1520 at beta = 0.229
+  beta    up: <ss>  beta f        m     | down: <ss>  beta f        m     | min theta (down)
+  0.215   0.40315 -0.79320016 +0.0e+00 | 0.40315 -0.79320016 +0.0e+00 | 2.4e-03
+  0.220   0.43036 -0.79944389 +0.0e+00 | 0.43036 -0.79944389 +0.0e+00 | 2.2e-03
+  0.224   0.45841 -0.80476831 +0.0e+00 | 0.45841 -0.80476831 +0.0e+00 | 2.1e-03
+  0.226   0.47682 -0.80757178 +0.0e+00 | 0.47682 -0.80757178 +0.0e+00 | 2.0e-03
+  0.228   0.50244 -0.81050393 +0.0e+00 | 0.50244 -0.81050393 +0.0e+00 | 1.9e-03
+  0.229   0.52295 -0.81203946 +0.0e+00 | 0.52295 -0.81203946 +0.0e+00 | 1.9e-03
+  0.230   0.67498 -0.81383637 +0.0e+00 | 0.67498 -0.81383637 +0.0e+00 | 8.9e-04
+  0.232   0.70619 -0.81799240 +0.0e+00 | 0.70619 -0.81799240 +0.0e+00 | 6.5e-04
+  0.236   0.73783 -0.82667509 +0.0e+00 | 0.73783 -0.82667509 +0.0e+00 | 4.4e-04
+  0.240   0.75814 -0.83565759 +0.0e+00 | 0.75814 -0.83565759 +0.0e+00 | 3.3e-04
+  0.260   0.81235 -0.88300878 +0.0e+00 | 0.81235 -0.88300878 +0.0e+00 | 1.1e-04
+  the two scans coincide: one solution, no hysteresis on this grid
+
+equal sets (max |difference| in beta f and h at m_fixed = 0.3, beta = 0.20 and 0.25):
+  2x3 + hexagon vs hexagon: 1.0e-14
+  2x3 + tri(3) + hexagon vs tri(3) + hexagon: 1.5e-14
+  2x3 + tri(3) vs tri(3): 7.1e-14
+
+critical points (full Newton):
+  hexagon: beta_c = 0.263500586
+  2x3 + hexagon: beta_c = 0.263500586
+  tri(3) + hexagon: beta_c = 0.264907013
+  2x3 + tri(3) + hexagon: beta_c = 0.264907013
+
+tri(3) + hexagon, ordered solution at h = 0 (start from the hexagon solution):
+  beta 0.27: m = 0.56547009 (hexagon 0.59629112, exact 0.00000000), beta f = -0.8701447273, residual 5e-15
+  beta 0.28: m = 0.75510258 (hexagon 0.76020417, exact 0.73105165), beta f = -0.8906490490, residual 6e-14
+  beta 0.3: m = 0.87055991 (hexagon 0.87108166, exact 0.86959604), beta f = -0.9369711960, residual 5e-14
+  beta 0.35: m = 0.95250956 (hexagon 0.95252033, exact 0.95250046), beta f = -1.0680974927, residual 9e-13
+
+===== out_pairs_chi.txt =====
+
+tri(3)
+  beta     <ss>(m=0)   h/m at m = 1e-4
+  0.2000   0.34286     +0.568298   <ss> = 0.34286
+  0.2100   0.38052     +0.435777   <ss> = 0.38052
+  0.2200   0.43036     +0.313651   <ss> = 0.43036
+  0.2210   0.43666     +0.298060   <ss> = 0.43666
+  0.2220   0.44337     +0.279776   <ss> = 0.44337
+  0.2230   0.45058     +0.256802   <ss> = 0.45058
+  0.2240   0.45841     +0.224957   <ss> = 0.45841
+  0.2250   0.46706     +0.173832   <ss> = 0.46706
+  0.2260   0.47682     +0.068511   <ss> = 0.47682
+  0.2270   0.48824     -0.323573   <ss> = 0.48824
+  0.2280   0.50244     +1.952172   <ss> = 0.50244
+  0.2285   0.51143     +0.933654   <ss> = 0.51143
+  0.2290   0.52295     +0.702861   <ss> = 0.52295
+  0.2292   0.52889     +0.653573   <ss> = 0.52889
+  0.2294   0.53635     +0.615487   <ss> = 0.53635
+  0.2296   0.54744     +0.584073   <ss> = 0.54744
+  0.2298   0.66948     +0.573266   <ss> = 0.66948
+  0.2300   0.67498     +0.572985   <ss> = 0.67498
+  0.2320   0.70619     +0.564404   <ss> = 0.70619
+  0.2400   0.75814     +0.519154   <ss> = 0.75814
+  0.2600   0.81235     +0.422349   <ss> = 0.81235
+  0.3000   0.86045     +0.292235   <ss> = 0.86045
+
+2x3
+  beta     <ss>(m=0)   h/m at m = 1e-4
+  0.2000   0.34216     +0.567154   <ss> = 0.34216
+  0.2100   0.37872     +0.433894   <ss> = 0.37872
+  0.2200   0.42454     +0.316316   <ss> = 0.42454
+  0.2210   0.42995     +0.303576   <ss> = 0.42995
+  0.2220   0.43557     +0.289988   <ss> = 0.43557
+  0.2230   0.44142     +0.275109   <ss> = 0.44142
+  0.2240   0.44754     +0.258251   <ss> = 0.44754
+  0.2250   0.45396     +0.238276   <ss> = 0.45396
+  0.2260   0.46072     +0.213173   <ss> = 0.46072
+  0.2270   0.46787     +0.179036   <ss> = 0.46787
+  0.2280   0.47548     +0.127187   <ss> = 0.47548
+  0.2290   0.48364     +0.033768   <ss> = 0.48364
+  0.2300   0.49244     -0.198723   <ss> = 0.49244
+  0.2310   0.50203     -1.976756   <ss> = 0.50204
+  0.2320   0.51263     +1.312210   <ss> = 0.51263
+  0.2330   0.52450     +0.736287   <ss> = 0.52450
+  0.2340   0.53807     +0.589073   <ss> = 0.53807
+  0.2350   0.55395     +0.524647   <ss> = 0.55395
+  0.2360   0.57309     +0.491869   <ss> = 0.57309
+  0.2380   0.62493     +0.470295   <ss> = 0.62493
+  0.2400   0.68209     +0.469893   <ss> = 0.68209
+  0.2450   0.76402     +0.455978   <ss> = 0.76402
+  0.2600   0.82153     +0.393001   <ss> = 0.82153
+  0.3000   0.86903     +0.273940   <ss> = 0.86903
+
+===== out_pairs_ordered.txt =====
+
+tri(3): zero of h/m at beta = 0.226336
+  beta   ordered: m, beta f              | symmetric: beta f   | f_ord - f_sym
+  0.210  m = 0.000000, -0.78732697      | -0.78732697        | +4.44e-16
+  0.220  no solution                    | -0.79944389        | 
+  0.225  no solution                    | -0.80615629        | 
+  0.230  no solution                    | -0.81383637        | 
+  0.240  no solution                    | -0.83565759        | 
+  0.250  no solution                    | -0.85893877        | 
+  0.270  no solution                    | -0.90762484        | 
+  0.300  no solution                    | -0.98371978        | 
+
+2x3: zero of h/m at beta = 0.229230
+  beta   ordered: m, beta f              | symmetric: beta f   | f_ord - f_sym
+  0.210  m = 0.000000, -0.78726676      | -0.78726676        | -2.55e-15
+  0.220  no solution                    | -0.79928408        | 
+  0.225  no solution                    | -0.80586499        | 
+  0.230  no solution                    | -0.81294708        | 
+  0.240  no solution                    | -0.82994717        | 
+  0.250  no solution                    | -0.85261211        | 
+  0.270  no solution                    | -0.90180496        | 
+  0.300  no solution                    | -0.97872074        | 
+

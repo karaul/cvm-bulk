@@ -1,0 +1,2 @@
+2x8: unknowns = 12542; s/k = +1 S[16] -1 S[14] -1 S[8] +1 S[7]; beta f(0.30) = -0.7905590693; (beta J)_c = 0.432783  deviation 1.79%  [native (c), tables 0 s, total 12 s]
+2x9: unknowns = 49726; s/k = +1 S[18] -1 S[16] -1 S[9] +1 S[8]; beta f(0.30) = -0.7905590706; (beta J)_c = 0.433622  deviation 1.60%  [native (c), tables 20 s, total 119 s]

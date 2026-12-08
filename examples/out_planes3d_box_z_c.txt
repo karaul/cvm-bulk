@@ -1,0 +1,26 @@
+=== 2x2x3, axis z: invariant under D4h: True, unknowns = 356, sum rules (1, 3, 3), engine native (c)
+    s/k = +1 S[12] -1 S[8] -2 S[6] +2 S[4] +1 S[3] -1 S[2]
+    K = 0.10, h = 0: beta f = -0.7084418740  <ss>_xy = 0.104072  <ss>_z = 0.104073  max|R| = 2e-14
+    K = 0.15, h = 0: beta f = -0.7285440566  <ss>_xy = 0.166053  <ss>_z = 0.166066  max|R| = 2e-15
+    K = 0.18, h = 0: beta f = -0.7454942424  <ss>_xy = 0.212351  <ss>_z = 0.212411  max|R| = 4e-13
+    K = 0.20, h = 0: beta f = -0.7593657605  <ss>_xy = 0.251609  <ss>_z = 0.251760  max|R| = 1e-15
+    K_c = 0.219190; deviation from 0.22165: 1.11%  (0.4 s)
+    T = 4.2: m = 0.6580210  (18-point, paper: 0.6572414)  <ss>_xy = 0.545260  <ss>_z = 0.545313  max|R| = 7e-13
+    T = 4.0: m = 0.7510964  (18-point, paper: 0.7509519)  <ss>_xy = 0.636210  <ss>_z = 0.636228  max|R| = 3e-13
+    T = 3.7: m = 0.8399399  (18-point, paper: 0.8399256)  <ss>_xy = 0.743244  <ss>_z = 0.743248  max|R| = 1e-12
+    T = 4.3: m = 0.5911302  (18-point, paper: 0.5891051)  <ss>_xy = 0.491580  <ss>_z = 0.491668  max|R| = 4e-14
+    T = 4.4: m = 0.4967557  (18-point, paper: 0.4905811)  <ss>_xy = 0.430277  <ss>_z = 0.430422  max|R| = 5e-13
+    T = 4.5: m = 0.3353150  (18-point, paper: 0.3067063)  <ss>_xy = 0.357944  <ss>_z = 0.358187  max|R| = 2e-14
+=== planes (common line along z) + 2x2x3 (axis z): invariant under D4h: True, unknowns = 2951, sum rules (1, 3, 3), engine native (c)
+    s/k = +1 S[15] +1 S[12] -1 S[10] -4 S[9] -1 S[8] +2 S[6] +4 S[6] -2 S[4]
+    K = 0.10, h = 0: beta f = -0.7084418916  <ss>_xy = 0.104073  <ss>_z = 0.104073  max|R| = 4e-13
+    K = 0.15, h = 0: beta f = -0.7285449618  <ss>_xy = 0.166078  <ss>_z = 0.166080  max|R| = 9e-14
+    K = 0.18, h = 0: beta f = -0.7455013760  <ss>_xy = 0.212530  <ss>_z = 0.212539  max|R| = 2e-14
+    K = 0.20, h = 0: beta f = -0.7593945821  <ss>_xy = 0.252344  <ss>_z = 0.252379  max|R| = 3e-12
+    K_c = 0.220029; deviation from 0.22165: 0.73%  (5.6 s)
+    T = 4.2: m = 0.6572299  (18-point, paper: 0.6572414)  <ss>_xy = 0.544930  <ss>_z = 0.544940  max|R| = 2e-12
+    T = 4.0: m = 0.7509505  (18-point, paper: 0.7509519)  <ss>_xy = 0.636136  <ss>_z = 0.636138  max|R| = 3e-12
+    T = 3.7: m = 0.8399255  (18-point, paper: 0.8399256)  <ss>_xy = 0.743236  <ss>_z = 0.743236  max|R| = 5e-11
+    T = 4.3: m = 0.5890667  (18-point, paper: 0.5891051)  <ss>_xy = 0.490840  <ss>_z = 0.490861  max|R| = 6e-12
+    T = 4.4: m = 0.4904265  (18-point, paper: 0.4905811)  <ss>_xy = 0.428492  <ss>_z = 0.428534  max|R| = 3e-14
+    T = 4.5: m = 0.3056669  (18-point, paper: 0.3067063)  <ss>_xy = 0.352999  <ss>_z = 0.353088  max|R| = 6e-15

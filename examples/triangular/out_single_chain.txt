@@ -1,0 +1,30 @@
+
+=== tri(5), group D3: 5395 unknowns; chain of 3 levels: 3+3 -> 10 -> 15 sites; tables 0s
+  beta 0.28: chain   m = 0.74538237, passes 1294, 0.9s   exact 0.73105165
+  beta 0.3: chain   m = 0.86988384, passes 2075, 1.4s   exact 0.86959604
+  beta 0.3: isotherm m = 0.86988384, passes 26507, 22.3s
+  beta 0.35: chain   m = 0.95250140, passes 6694, 6.3s   exact 0.95250046
+
+=== 2x6, group C2: 1574 unknowns; chain of 5 levels: 3+3 -> 6 -> 8 -> 10 -> 12 sites; tables 0s
+  beta 0.28: chain   m = 0.74221224, passes 767, 0.1s   exact 0.73105165
+  beta 0.3: chain   m = 0.86974634, passes 995, 0.1s   exact 0.86959604
+  beta 0.3: isotherm m = 0.86974634, passes 11879, 1.3s
+  beta 0.35: chain   m = 0.95250068, passes 2020, 0.2s   exact 0.95250046
+
+=== 2x7, group C2: 6218 unknowns; chain of 6 levels: 3+3 -> 6 -> 8 -> 10 -> 12 -> 14 sites; tables 0s
+  beta 0.28: chain   m = 0.73927286, passes 1286, 0.4s   exact 0.73105165
+  beta 0.3: chain   m = 0.86966700, passes 1576, 0.4s   exact 0.86959604
+  beta 0.3: isotherm m = 0.86966700, passes 19833, 8.6s
+  beta 0.35: chain   m = 0.95250051, passes 4609, 1.3s   exact 0.95250046
+
+=== 3x5, group C2: 14134 unknowns; chain of 4 levels: 3+3 -> 9 -> 12 -> 15 sites; tables 0s
+  beta 0.28: chain   m = 0.74092232, passes 1526, 0.8s   exact 0.73105165
+  beta 0.3: chain   m = 0.86971465, passes 2701, 1.8s   exact 0.86959604
+  beta 0.3: isotherm m = 0.86971465, passes 36973, 34.3s
+  beta 0.35: chain   m = 0.95250062, passes 10562, 7.6s   exact 0.95250046
+
+=== 2x8, group C2: 24718 unknowns; chain of 7 levels: 3+3 -> 6 -> 8 -> 10 -> 12 -> 14 -> 16 sites; tables 0s
+  beta 0.28: chain   m = 0.73723650, passes 2117, 1.9s   exact 0.73105165
+  beta 0.3: chain   m = 0.86963097, passes 3031, 3.4s   exact 0.86959604
+  beta 0.3: isotherm m = 0.86963097, passes 40006, 80.0s
+  beta 0.35: chain   m = 0.95250047, passes 10109, 13.0s   exact 0.95250046

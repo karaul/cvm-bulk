@@ -1,0 +1,58 @@
+===== out_isotherm_walk_4x4.txt =====
+4x4: 14121 unknowns, engine native (c), method newton, tables 0.5s
+  hot point beta = 0.15, h = 0.5: m = 0.269439
+
+  beta = 0.28: at h = 0.5 m = 0.913394  [49s]; isotherm toward h = 0
+     h            m          <ss>      beta f
+     0.250000     0.88066656  0.812368  -0.9495634641
+     0.125000     0.84955547  0.781061  -0.9192289471
+     0.062500     0.82130012  0.758416  -0.9045853828
+     0.031250     0.79665853  0.742776  -0.8974972760
+     0.015625     0.77615703  0.732411  -0.8940531796
+     0.007812     0.76018508  0.725834  -0.8923716441
+     0.003906     0.74879848  0.721866  -0.8915461064
+     0.000000     0.73219781  0.717027  -0.8907354846
+     binodal: m = 0.73219781, beta f = -0.8907354846, max|R| = 4e-12; exact m = 0.73105165
+     passes 51332, 91s
+
+  beta = 0.3: at h = 0.5 m = 0.939038  [45s]; isotherm toward h = 0
+     h            m          <ss>      beta f
+     0.250000     0.91866773  0.864023  -1.0044536232
+     0.125000     0.90196001  0.843787  -0.9702938679
+     0.062500     0.88954133  0.830664  -0.9534918440
+     0.031250     0.88112976  0.822759  -0.9451901478
+     0.015625     0.87590369  0.818276  -0.9410717452
+     0.007812     0.87288814  0.815850  -0.9390223155
+     0.003906     0.87124339  0.814579  -0.9380003532
+     0.000000     0.86948447  0.813263  -0.9369803833
+     binodal: m = 0.86948447, beta f = -0.9369803833, max|R| = 3e-11; exact m = 0.86959604
+     passes 65467, 121s
+
+===== out_isotherm_tri3.txt =====
+tri3: 16 unknowns (15 at fixed m), engine native (c); exact beta_c = 0.274653; isotherms from theta_A = 0.01
+  beta    branch from small densities   binodal point (zero of h)                    largest field before the centre          Jacobian
+  0.2000  passes through              no zero of h at theta_A < 1/2         max h (theta < 1/2) = -0.00568 at 0.495   min eig 1.1e-01 at 0.725   min theta at the end 1.2e-09   [0s]
+  0.2200  ends at theta_A = 0.22161    no zero of h at theta_A < 1/2         max h (theta < 1/2) = -0.27284 at 0.222   min eig 9.9e-04 at 0.222   min theta at the end 1.1e-03   [1s]
+  0.2250  ends at theta_A = 0.17693    no zero of h at theta_A < 1/2         max h (theta < 1/2) = -0.32923 at 0.177   min eig 1.4e-04 at 0.177   min theta at the end 7.2e-04   [1s]
+  0.2280  ends at theta_A = 0.15932    no zero of h at theta_A < 1/2         max h (theta < 1/2) = -0.34964 at 0.159   min eig 5.1e-05 at 0.159   min theta at the end 5.7e-04   [1s]
+  0.2300  ends at theta_A = 0.14954    no zero of h at theta_A < 1/2         max h (theta < 1/2) = -0.36014 at 0.149   min eig 1.7e-03 at 0.150   min theta at the end 4.9e-04   [2s]
+  0.2400  ends at theta_A = 0.11414    no zero of h at theta_A < 1/2         max h (theta < 1/2) = -0.39030 at 0.114   min eig 3.3e-03 at 0.114   min theta at the end 2.6e-04   [2s]
+  0.2500  ends at theta_A = 0.09110    no zero of h at theta_A < 1/2         max h (theta < 1/2) = -0.39740 at 0.091   min eig 4.2e-03 at 0.091   min theta at the end 1.5e-04   [2s]
+  0.2600  ends at theta_A = 0.07457    no zero of h at theta_A < 1/2         max h (theta < 1/2) = -0.39154 at 0.075   min eig 3.4e-03 at 0.075   min theta at the end 8.8e-05   [3s]
+  0.2800  ends at theta_A = 0.05234    no zero of h at theta_A < 1/2         max h (theta < 1/2) = -0.35938 at 0.052   min eig 1.0e-02 at 0.052   min theta at the end 3.4e-05   [3s]
+  0.3000  ends at theta_A = 0.03821    no zero of h at theta_A < 1/2         max h (theta < 1/2) = -0.31290 at 0.038   min eig 1.4e-02 at 0.038   min theta at the end 1.4e-05   [3s]
+  0.3500  ends at theta_A = 0.01917    no zero of h at theta_A < 1/2         max h (theta < 1/2) = -0.17675 at 0.019   min eig 6.8e-02 at 0.019   min theta at the end 2.0e-06   [3s]
+  the branch stops passing through between beta = 0.21688 and 0.21695; at 0.21695 it ends at theta_A = 0.2991, h = -0.17454, smallest eigenvalue there -2.8e-04, min theta 2.0e-03   [7s]
+
+===== out_isotherm_tri3_both.txt =====
+tri3: 16 unknowns (15 at fixed m), engine native (c); exact beta_c = 0.274653; isotherms from theta_A = 0.01
+  beta     gas branch: theta_A up to, h there | centre branch: theta_A down to, h there, h/m at centre | overlap in h | transition field (equal beta f), m_gas -> m_centre
+  0.2000   passes through             | reaches theta_A = 0.01, h/m = +0.5683 |    [1s]
+  0.2100   passes through             | reaches theta_A = 0.01, h/m = +0.4358 |    [1s]
+  0.2165   passes through             | reaches theta_A = 0.01, h/m = +0.3590 |    [2s]
+  0.2200   0.22161, h = -0.27293 | 0.41373, h = -0.05347, h/m = +0.3137 | branches do not overlap in h   [2s]
+  0.2250   0.17693, h = -0.32958 | 0.48046, h = -0.00314, h/m = +0.1734 | branches do not overlap in h   [3s]
+  0.2280   0.15932, h = -0.35013 | 0.03633, h = -1.43078, h/m = +1.1431 | h from -1.43434 to -0.34964 | beta f(h) of the two branches do not cross: gas branch lower   [4s]
+  0.2300   0.14954, h = -0.36062 | 0.03733, h = -1.37745, h/m = +0.5730 | h from -1.38023 to -0.36014 | beta f(h) of the two branches do not cross: gas branch lower   [4s]
+  0.2400   0.11414, h = -0.39038 | 0.05401, h = -0.99649, h/m = +0.5192 | h from -0.99698 to -0.39030 | beta f(h) of the two branches do not cross: gas branch lower   [5s]
+(the run stopped here with a numerical error in the auxiliary Newton solver of the script: singular matrix, then NaN)

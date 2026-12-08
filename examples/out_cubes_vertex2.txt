@@ -1,0 +1,341 @@
+=== vertex2 alone: 15 sites in the cube cluster, basic clusters with orientations = 4, unknowns = 3209, sum rules (1, 3, 3) (lattice (1, 3, 3)), tables 74.6 s, engine native (c)
+    s/k = +4 S[15] -6 S[9] -7 S[8] -12 S[8] +3 S[7] -24 S[6] -12 S[6] +96 S[5] +48 S[5] +24 S[5] -27 S[4] -48 S[4] -72 S[4] -12 S[4] +48 S[3] -3 S[2]
+    15 sites, 4 orientation(s), a = 1:
+        z = 0:
+        ...
+        oo.
+        oo.
+        z = 1:
+        .oo
+        ooo
+        oo.
+        z = 2:
+        .oo
+        .oo
+        ...
+    9 sites, 6 orientation(s), a = -1:
+        z = 0:
+        ...
+        .o.
+        ...
+        z = 1:
+        .oo
+        ooo
+        oo.
+        z = 2:
+        ...
+        .o.
+        ...
+    8 sites, 1 orientation(s), a = -7:
+        z = 0:
+        oo
+        oo
+        z = 1:
+        oo
+        oo
+    8 sites, 12 orientation(s), a = -1:
+        z = 0:
+        ...
+        oo.
+        z = 1:
+        .oo
+        oo.
+        z = 2:
+        .oo
+        ...
+    7 sites, 1 orientation(s), a = 3:
+        z = 0:
+        ...
+        .o.
+        ...
+        z = 1:
+        .o.
+        ooo
+        .o.
+        z = 2:
+        ...
+        .o.
+        ...
+    6 sites, 24 orientation(s), a = -1:
+        z = 0:
+        ..
+        o.
+        z = 1:
+        oo
+        oo
+        z = 2:
+        ..
+        .o
+    6 sites, 12 orientation(s), a = -1:
+        z = 0:
+        ..
+        o.
+        z = 1:
+        oo
+        oo
+        z = 2:
+        .o
+        ..
+    5 sites, 24 orientation(s), a = 4:
+        z = 0:
+        o.
+        oo
+        z = 1:
+        ..
+        oo
+    5 sites, 48 orientation(s), a = 1:
+        z = 0:
+        ..
+        o.
+        z = 1:
+        o.
+        oo
+        z = 2:
+        ..
+        .o
+    5 sites, 24 orientation(s), a = 1:
+        z = 0:
+        ..
+        o.
+        z = 1:
+        .o
+        oo
+        z = 2:
+        .o
+        ..
+    4 sites, 3 orientation(s), a = -9:
+        z = 0:
+        oo
+        z = 1:
+        oo
+    4 sites, 8 orientation(s), a = -6:
+        z = 0:
+        o.
+        oo
+        z = 1:
+        ..
+        o.
+    4 sites, 24 orientation(s), a = -3:
+        z = 0:
+        ..
+        oo
+        z = 1:
+        o.
+        o.
+    4 sites, 12 orientation(s), a = -1:
+        z = 0:
+        o.
+        z = 1:
+        oo
+        z = 2:
+        .o
+    3 sites, 12 orientation(s), a = 4:
+        z = 0:
+        oo
+        z = 1:
+        o.
+    2 sites, 3 orientation(s), a = -1:
+        z = 0:
+        o
+        z = 1:
+        o
+    K = 0.15, h = 0: beta f = -0.7285446795  <ss> = 0.166073  max|R| = 8e-14
+    K = 0.18, h = 0: beta f = -0.7455011737  <ss> = 0.212574  max|R| = 5e-14
+      beta = 0.1500: h/m = +1.558267
+      beta = 0.1550: h/m = +1.376145
+      beta = 0.1600: h/m = +1.208046
+      beta = 0.1650: h/m = +1.052821
+      beta = 0.1700: h/m = +0.909477
+      beta = 0.1750: h/m = +0.777166
+      beta = 0.1800: h/m = +0.655174
+      beta = 0.1850: h/m = +0.542921
+      beta = 0.1900: h/m = +0.439981
+      beta = 0.1950: h/m = +0.346135
+      beta = 0.2000: h/m = +0.261543
+      beta = 0.2050: h/m = +0.187446
+      beta = 0.2050: h/m = +0.187446
+      beta = 0.2060: h/m = +0.174281
+      beta = 0.2070: h/m = +0.161975
+      beta = 0.2080: h/m = +0.151224
+    no critical point: paramagnetic branch followed to K = 0.208 (h/m = 0.1512), lost at K = 0.209  (5.1 s)
+=== three planes + vertex2: 15 sites in the cube cluster, basic clusters with orientations = 5, unknowns = 15142, sum rules (1, 3, 3) (lattice (1, 3, 3)), tables 268.8 s, engine native (c)
+    s/k = +1 S[19] +4 S[15] -4 S[13] -3 S[10] -24 S[9] -6 S[8] -7 S[8] -12 S[8] +24 S[8] +24 S[7] +24 S[7] +24 S[7] -12 S[6] -12 S[6] -12 S[6] -12 S[6] +3 S[4]
+    19 sites, 1 orientation(s), a = 1:
+        z = 0:
+        .o.
+        ooo
+        .o.
+        z = 1:
+        ooo
+        ooo
+        ooo
+        z = 2:
+        .o.
+        ooo
+        .o.
+    15 sites, 4 orientation(s), a = 1:
+        z = 0:
+        ...
+        oo.
+        oo.
+        z = 1:
+        .oo
+        ooo
+        oo.
+        z = 2:
+        .oo
+        .oo
+        ...
+    13 sites, 4 orientation(s), a = -1:
+        z = 0:
+        ...
+        oo.
+        .o.
+        z = 1:
+        .oo
+        ooo
+        oo.
+        z = 2:
+        .o.
+        .oo
+        ...
+    10 sites, 3 orientation(s), a = -1:
+        z = 0:
+        .o.
+        .o.
+        z = 1:
+        ooo
+        ooo
+        z = 2:
+        .o.
+        .o.
+    9 sites, 24 orientation(s), a = -1:
+        z = 0:
+        .o.
+        oo.
+        z = 1:
+        ooo
+        oo.
+        z = 2:
+        .o.
+        ...
+    8 sites, 6 orientation(s), a = -1:
+        z = 0:
+        .o
+        o.
+        z = 1:
+        oo
+        oo
+        z = 2:
+        .o
+        o.
+    8 sites, 1 orientation(s), a = -7:
+        z = 0:
+        oo
+        oo
+        z = 1:
+        oo
+        oo
+    8 sites, 12 orientation(s), a = -1:
+        z = 0:
+        ...
+        oo.
+        z = 1:
+        .oo
+        oo.
+        z = 2:
+        .oo
+        ...
+    8 sites, 24 orientation(s), a = 1:
+        z = 0:
+        .o.
+        .o.
+        z = 1:
+        oo.
+        ooo
+        z = 2:
+        ...
+        .o.
+    7 sites, 24 orientation(s), a = 1:
+        z = 0:
+        .o
+        o.
+        z = 1:
+        oo
+        oo
+        z = 2:
+        ..
+        o.
+    7 sites, 8 orientation(s), a = 3:
+        z = 0:
+        oo
+        oo
+        z = 1:
+        o.
+        oo
+    7 sites, 24 orientation(s), a = 1:
+        z = 0:
+        ...
+        oo.
+        z = 1:
+        .oo
+        oo.
+        z = 2:
+        .o.
+        ...
+    6 sites, 12 orientation(s), a = -1:
+        z = 0:
+        ..
+        o.
+        z = 1:
+        oo
+        oo
+        z = 2:
+        ..
+        o.
+    6 sites, 12 orientation(s), a = -1:
+        z = 0:
+        o.
+        oo
+        z = 1:
+        o.
+        oo
+    6 sites, 12 orientation(s), a = -1:
+        z = 0:
+        o.
+        oo
+        z = 1:
+        .o
+        oo
+    6 sites, 12 orientation(s), a = -1:
+        z = 0:
+        ...
+        .o.
+        z = 1:
+        .oo
+        oo.
+        z = 2:
+        .o.
+        ...
+    4 sites, 3 orientation(s), a = 1:
+        z = 0:
+        oo
+        z = 1:
+        oo
+    K = 0.15, h = 0: beta f = -0.7285450802  <ss> = 0.166083  max|R| = 7e-14
+    K = 0.18, h = 0: beta f = -0.7455034336  <ss> = 0.212599  max|R| = 7e-13
+      beta = 0.1700: h/m = +0.909570
+      beta = 0.1750: h/m = +0.777269
+      beta = 0.1800: h/m = +0.655269
+      beta = 0.1850: h/m = +0.542968
+      beta = 0.1900: h/m = +0.439886
+      beta = 0.1950: h/m = +0.345684
+      beta = 0.2000: h/m = +0.260195
+      beta = 0.2050: h/m = +0.183518
+      beta = 0.2100: h/m = +0.116258
+      beta = 0.2150: h/m = +0.060496
+      beta = 0.2150: h/m = +0.060496
+      beta = 0.2160: h/m = +0.051280
+      beta = 0.2170: h/m = +0.043100
+      beta = 0.2180: h/m = +0.036638
+    no critical point: paramagnetic branch followed to K = 0.218 (h/m = 0.0366), lost at K = 0.219  (1343.5 s)

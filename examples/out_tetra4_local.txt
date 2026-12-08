@@ -1,0 +1,70 @@
+=== four cubes around a common centre, tetrahedral octants (23 sites): basic clusters with orientations = 2, unknowns = 345379, sum rules (1, 3, 3) (lattice (1, 3, 3)), tables 151 s, engine native (c)
+    s/k = +2 S[23] -1 S[19] -6 S[14] -6 S[14] +12 S[12] -12 S[10] -12 S[10] -3 S[10] +24 S[9] +24 S[9] +48 S[9] +24 S[9] -24 S[8] -24 S[8] -48 S[8] -48 S[8] -6 S[8] -7 S[8] -24 S[8] -12 S[8] -6 S[8] +48 S[7] +24 S[7] +24 S[7] +48 S[7] +24 S[7] -12 S[6] -24 S[6] -12 S[6] -24 S[6] -12 S[6] +24 S[5] -3 S[4]
+    K = 0.1500: h/m = +1.558298  CG passes 209  max|R| = 1e-13  beta f(h=0) = -0.7285450401  <ss> = 0.166081  (154 s)
+    K = 0.1550: h/m = +1.376185  CG passes 129  max|R| = 6e-14  (73 s)
+    K = 0.1600: h/m = +1.208094  CG passes 134  max|R| = 9e-14  beta f(h=0) = -0.7337402856  <ss> = 0.180422  (111 s)
+    K = 0.1650: h/m = +1.052875  CG passes 142  max|R| = 2e-13  (71 s)
+    K = 0.1700: h/m = +0.909531  CG passes 150  max|R| = 1e-13  beta f(h=0) = -0.7393808041  <ss> = 0.195810  (121 s)
+    K = 0.1750: h/m = +0.777205  CG passes 157  max|R| = 1e-13  (82 s)
+    K = 0.1800: h/m = +0.655165  CG passes 172  max|R| = 1e-13  beta f(h=0) = -0.7455025097  <ss> = 0.212567  (135 s)
+    K = 0.1850: h/m = +0.542796  CG passes 181  max|R| = 4e-13  (99 s)
+    K = 0.1900: h/m = +0.439598  CG passes 194  max|R| = 2e-13  beta f(h=0) = -0.7521534412  <ss> = 0.231198  (161 s)
+    K = 0.1950: h/m = +0.345193  CG passes 203  max|R| = 1e-12  (101 s)
+    K = 0.2000: h/m = +0.259339  CG passes 223  max|R| = 1e-12  beta f(h=0) = -0.7594016657  <ss> = 0.252583  (181 s)
+    K = 0.2050: h/m = +0.181964  CG passes 250  max|R| = 1e-12  (128 s)
+    K = 0.2100: h/m = +0.113245  CG passes 282  max|R| = 2e-12  beta f(h=0) = -0.7673532962  <ss> = 0.278540  (253 s)
+    K = 0.2150: h/m = +0.053782  CG passes 321  max|R| = 2e-12  (159 s)
+    K = 0.2200: h/m = +0.005082  CG passes 386  max|R| = 4e-12  beta f(h=0) = -0.7762082807  <ss> = 0.314407  (311 s)
+    K = 0.2250: h/m = -0.028337  CG passes 661  max|R| = 1e-13  (320 s)
+    RESULT: h/m changes sign between K = 0.2200 and 0.2250; linear interpolation K_c = 0.22076, deviation from 0.22165: 0.40%
+    total time 2623 s
+
+--- уточнение критической точки (шаг 0.0005) ---
+start from K = 0.22, h/m = +0.005082
+K = 0.2205: h/m = +0.000921  CG passes 372  max|R| = 2e-13 (179 s)
+K = 0.2210: h/m = -0.003089  CG passes 394  max|R| = 3e-13 (195 s)
+RESULT: sign change between 0.2205 and 0.2210; K_c = 0.22061, deviation 0.47%
+
+--- упорядоченная фаза: K = 0.225, намагниченность фиксирована и увеличивается шагами ---
+K = 0.225, fixed m = 0.001: h = -2.833740e-05  h/m = -0.028337  beta f = -0.7811237221  CG passes 285 (129 s)
+K = 0.225, fixed m = 0.01: h = -2.833667e-04  h/m = -0.028337  beta f = -0.7811240377  CG passes 414 (197 s)
+K = 0.225, fixed m = 0.02: h = -5.666880e-04  h/m = -0.028334  beta f = -0.7811249940  CG passes 392 (182 s)
+K = 0.225, fixed m = 0.04: h = -1.132977e-03  h/m = -0.028324  beta f = -0.7811288185  CG passes 357 (165 s)
+K = 0.225, fixed m = 0.07: h = -1.980262e-03  h/m = -0.028289  beta f = -0.7811393278  CG passes 503 (229 s)
+K = 0.225, fixed m = 0.1: h = -2.821268e-03  h/m = -0.028213  beta f = -0.7811555382  CG passes 467 (212 s)
+K = 0.225, fixed m = 0.13: h = -3.648074e-03  h/m = -0.028062  beta f = -0.7811773834  CG passes 477 (211 s)
+K = 0.225, fixed m = 0.16: h = -4.446311e-03  h/m = -0.027789  beta f = -0.7812047236  CG passes 488 (213 s)
+K = 0.225, fixed m = 0.2: h = -5.422560e-03  h/m = -0.027113  beta f = -0.7812492344  CG passes 620 (288 s)
+K = 0.225, fixed m = 0.24: h = -6.204738e-03  h/m = -0.025853  beta f = -0.7813017544  CG passes 646 (289 s)
+K = 0.225, fixed m = 0.28: h = -6.624542e-03  h/m = -0.023659  beta f = -0.7813598425  CG passes 857 (369 s)
+K = 0.225, fixed m = 0.32: h = -6.413295e-03  h/m = -0.020042  beta f = -0.7814191165  CG passes 1099 (482 s)
+K = 0.225, fixed m = 0.36: no solution (0 s)
+
+--- прочие попытки ---
+холодный старт при T = 4.0 с m = 0.7509518: решения нет
+K = 0.22500, h = 0.01: no solution (2149 s)
+
+--- упорядоченная фаза: лестница по m с сохранением (K = 0.225) ---
+K = 0.225, fixed m = 0.1: h = -2.821268e-03  h/m = -0.028213  beta f = -0.7811555382  CG passes 446 (205 s)
+K = 0.225, fixed m = 0.14: h = -3.918281e-03  h/m = -0.027988  beta f = -0.7811858962  CG passes 439 (204 s)
+K = 0.225, fixed m = 0.18: h = -4.951211e-03  h/m = -0.027507  beta f = -0.7812258785  CG passes 648 (304 s)
+K = 0.225, fixed m = 0.22: h = -5.846465e-03  h/m = -0.026575  beta f = -0.7812746105  CG passes 666 (304 s)
+K = 0.225, fixed m = 0.26: h = -6.473976e-03  h/m = -0.024900  beta f = -0.7813303199  CG passes 682 (328 s)
+K = 0.225, fixed m = 0.3: h = -6.619467e-03  h/m = -0.022065  beta f = -0.7813897078  CG passes 1045 (494 s)
+K = 0.225, fixed m = 0.33: h = -6.217978e-03  h/m = -0.018842  beta f = -0.7814333394  CG passes 1024 (476 s)
+K = 0.225, fixed m = 0.36: no solution (0 s); step halved
+K = 0.225, fixed m = 0.345: h = -5.787758e-03  h/m = -0.016776  beta f = -0.7814536485  CG passes 900 (423 s)
+K = 0.225, fixed m = 0.375: no solution (0 s); step halved
+K = 0.225, fixed m = 0.36: h = -5.166156e-03  h/m = -0.014350  beta f = -0.7814721916  CG passes 1111 (538 s)
+K = 0.225, fixed m = 0.39: no solution (0 s); step halved
+K = 0.225, fixed m = 0.375: h = -4.319489e-03  h/m = -0.011519  beta f = -0.7814882671  CG passes 1299 (626 s)
+K = 0.225, fixed m = 0.405: no solution (0 s); step halved
+K = 0.225, fixed m = 0.39: no solution (0 s); step halved
+
+--- переход к управлению полем от m = 0.375 и продолжение по температуре при h = 0 ---
+start: K = 0.225, m = 0.375, h = -4.319489e-03; далее управление полем (начальная точка всегда допустима)
+K = 0.225, h = +0.00000: m = 0.4201952  beta f = -0.7815127676  <ss> = 0.395606  max|R| = 2e-12  CG passes 1053 (464 s)
+T = 4.4: m = 0.4873871 (18-point 0.4905665)  beta f = -0.7843216804  <ss> = 0.427691  max|R| = 6e-12  CG passes 1892 (870 s)
+T = 4.3: m = 0.5883519 (18-point 0.5891016)  beta f = -0.7916198222  <ss> = 0.490595  max|R| = 5e-12  CG passes 2301 (1053 s)
+T = 4.2: m = 0.6570199 (18-point 0.6572405)  beta f = -0.8002331577  <ss> = 0.544845  max|R| = 4e-11  CG passes 3708 (1726 s)
+(T = 4.1 и 4.0 не досчитаны)

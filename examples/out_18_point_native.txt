@@ -1,0 +1,8 @@
+unknowns = 17153; s/k = +1 S[18] -2 S[12] -1 S[9] +1 S[8] +2 S[6] -1 S[4]; tables built in 1 s; engine: native (c)
+T = 4.2: m = 0.6572405  (paper 0.6572414)  max|R| = 1e-12, CG passes 848, 7.6 s
+T = 4.0: m = 0.7509518  (paper 0.7509519)  max|R| = 8e-12, CG passes 802, 6.6 s
+T = 3.7: m = 0.8399256  (paper 0.8399256)  max|R| = 1e-10, CG passes 1502, 14.3 s
+T = 3.4: m = 0.8972562  (paper 0.8972562)  max|R| = 3e-09, CG passes 2833, 23.9 s
+T = 4.3: m = 0.5891016  (paper 0.5891051)  max|R| = 3e-12, CG passes 396, 3.4 s
+T = 4.4: m = 0.4905665  (paper 0.4905811)  max|R| = 5e-14, CG passes 425, 3.0 s
+T = 4.5: m = 0.3066068  (paper 0.3067063)  max|R| = 7e-14, CG passes 429, 3.5 s

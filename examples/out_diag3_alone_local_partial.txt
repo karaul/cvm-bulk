@@ -1,0 +1,10 @@
+=== three cubes along the body diagonal (22 sites), mode alone: basic clusters with orientations = 4, unknowns = 362507, sum rules (1, 3, 3) (lattice (1, 3, 3)), tables 65 s, engine native (c)
+    s/k = +4 S[22] -4 S[15] -12 S[12] -12 S[10] +24 S[9] -6 S[9] -3 S[8] +24 S[8] -24 S[7] +3 S[7] -24 S[6] +72 S[5] +48 S[5] -27 S[4] -48 S[4] -48 S[4] -12 S[4] +48 S[3] -3 S[2]
+    K = 0.1500: h/m = +1.558268  CG passes 244  max|R| = 2e-14  beta f(h=0) = -0.7285446766  <ss> = 0.166073  (94 s)
+    K = 0.1550: h/m = +1.376148  CG passes 134  max|R| = 2e-12  (31 s)
+    K = 0.1600: h/m = +1.208053  CG passes 138  max|R| = 3e-12  beta f(h=0) = -0.7337396323  <ss> = 0.180411  (50 s)
+    K = 0.1650: h/m = +1.052835  CG passes 148  max|R| = 3e-12  (34 s)
+    K = 0.1700: h/m = +0.909509  CG passes 150  max|R| = 9e-12  beta f(h=0) = -0.7393798525  <ss> = 0.195804  (55 s)
+    K = 0.1750: h/m = +0.777234  CG passes 159  max|R| = 9e-12  (36 s)
+    K = 0.1800: h/m = +0.655318  CG passes 169  max|R| = 5e-12  beta f(h=0) = -0.7455020231  <ss> = 0.212621  (63 s)
+    K = 0.1850: h/m = +0.543235  CG passes 194  max|R| = 6e-12  (43 s)

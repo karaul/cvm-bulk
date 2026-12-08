@@ -1,0 +1,148 @@
+===== out_triangle_start.txt =====
+algebraic triangle: beta_c = 0.255413, beta_g = 0.346574
+
+=== hexagon: 22 unknowns, engine native (c), tables 0.0s
+  beta 0.28  triangle spread      m = 0.76020417  beta f = -0.8906115316  passes    52     0.0s  max|R| 2e-13   exact m 0.73105165
+  beta 0.28  cold, field descent  m = 0.76020417  beta f = -0.8906115316  passes   251     0.0s  max|R| 2e-14   exact m 0.73105165
+  beta 0.30  triangle spread      m = 0.87108166  beta f = -0.9369642992  passes    40     0.0s  max|R| 1e-11   exact m 0.86959604
+  beta 0.30  cold, field descent  m = 0.87108166  beta f = -0.9369642992  passes   238     0.0s  max|R| 3e-14   exact m 0.86959604
+  beta 0.35  triangle spread      m = 0.95252033  beta f = -1.0680972471  passes    51     0.0s  max|R| 5e-13   exact m 0.95250046
+  beta 0.35  cold, field descent  m = 0.95252033  beta f = -1.0680972471  passes   220     0.0s  max|R| 7e-12   exact m 0.95250046
+
+=== rhombus 3x3: 120 unknowns, engine native (c), tables 0.1s
+  beta 0.28  chain 2 levels       m = 0.74313507  beta f = -0.8907139733  passes   447     0.0s  max|R| 8e-14   exact m 0.73105165
+  beta 0.28  triangle spread      m = 0.74313507  beta f = -0.8907139733  passes   447     0.0s  max|R| 8e-14   exact m 0.73105165
+  beta 0.28  cold, field descent  m = 0.74313507  beta f = -0.8907139733  passes  2094     0.0s  max|R| 4e-13   exact m 0.73105165
+  beta 0.30  chain 2 levels       m = 0.86962092  beta f = -0.9369808962  passes   511     0.0s  max|R| 6e-13   exact m 0.86959604
+  beta 0.30  triangle spread      m = 0.86962092  beta f = -0.9369808962  passes   511     0.0s  max|R| 6e-13   exact m 0.86959604
+  beta 0.30  cold, field descent  m = 0.86962092  beta f = -0.9369808962  passes  2563     0.0s  max|R| 5e-13   exact m 0.86959604
+  beta 0.35  chain 2 levels       m = 0.95249685  beta f = -1.0680977288  passes   953     0.0s  max|R| 3e-11   exact m 0.95250046
+  beta 0.35  triangle spread      m = 0.95249685  beta f = -1.0680977288  passes   953     0.0s  max|R| 3e-11   exact m 0.95250046
+  beta 0.35  cold, field descent  m = 0.95249685  beta f = -1.0680977288  passes  4029     0.0s  max|R| 2e-11   exact m 0.95250046
+
+=== 3 hexagons: 521 unknowns, engine native (c), tables 0.1s
+  beta 0.28  triangle spread      m = 0.74448198  beta f = -0.8907029353  passes   702     0.1s  max|R| 2e-13   exact m 0.73105165
+  beta 0.28  cold, field descent  no solution     9.9s   exact m 0.73105165
+  beta 0.30  triangle spread      m = 0.86985128  beta f = -0.9369782593  passes   681     0.1s  max|R| 2e-12   exact m 0.86959604
+  beta 0.30  cold, field descent  no solution    10.2s   exact m 0.86959604
+  beta 0.35  triangle spread      m = 0.95250128  beta f = -1.0680976431  passes  2103     0.2s  max|R| 1e-10   exact m 0.95250046
+  beta 0.35  cold, field descent  no solution    11.0s   exact m 0.95250046
+
+=== rhombus 4x4: 14121 unknowns, engine native (c), tables 0.6s
+  beta 0.28  chain 3 levels       m = 0.73219781  beta f = -0.8907354846  passes  3733     6.3s  max|R| 2e-12   exact m 0.73105165
+  beta 0.28  triangle spread      no solution   142.8s   exact m 0.73105165
+  beta 0.30  chain 3 levels       no solution   128.7s   exact m 0.86959604
+  beta 0.30  triangle spread      no solution    33.4s   exact m 0.86959604
+  beta 0.35  chain 3 levels       no solution   131.9s   exact m 0.95250046
+  beta 0.35  triangle spread      no solution    15.2s   exact m 0.95250046
+
+===== out_failures.txt =====
+
+=== box(3,4): 1445 unknowns
+  beta        <ss>      d<ss>/dbeta  min theta (cluster)   h/m        posdef
+  0.2420000  0.476741       4.67    1.90e-06 (12)        +0.11344   True
+  0.2440000  0.486634       4.95    1.76e-06 (12)        +0.10247   True
+  0.2460000  0.497268       5.32    1.62e-06 (12)        +0.09236   True
+  0.2480000  0.508994       5.86    1.48e-06 (12)        +0.08314   True
+  0.2500000  0.522759       6.88    1.33e-06 (12)        +0.07484   True
+  0.2510000  0.531596       8.84    1.25e-06 (12)        +0.07101   True
+  0.2515000  0.538106      13.02    1.19e-06 (12)        +0.06906   True
+  0.2516250  0.541566      27.67    1.16e-06 (12)        +0.06841   True
+  0.2516289  0.541870      77.82    1.16e-06 (12)        +0.06837   True
+  0.2516309  0.542091     113.16    1.16e-06 (12)        +0.06834   True
+  0.2516318  0.542262     175.24    1.15e-06 (12)        +0.06832   True
+  0.2516323  0.542431     345.65    1.15e-06 (12)        +0.06830   True
+  last beta with a solution: 0.2516323; step at stop 1.2e-07; 245s
+  parabola beta(<ss>) through the last 8 points: turning point at beta = 0.2516990, <ss> = 0.54681
+
+=== row of 3 hexagons: 1829 unknowns
+  beta        <ss>      d<ss>/dbeta  min theta (cluster)   h/m        posdef
+  0.2470000  0.502969       5.54    4.74e-07 (13)        +0.08775   True
+  0.2490000  0.515380       6.21    4.32e-07 (13)        +0.07899   True
+  0.2510000  0.530574       7.60    3.92e-07 (13)        +0.07113   True
+  0.2520000  0.542498      11.92    3.70e-07 (13)        +0.06734   True
+  0.2520625  0.543998      24.00    3.68e-07 (13)        +0.06704   True
+  0.2520938  0.545078      34.55    3.67e-07 (13)        +0.06686   True
+  last beta with a solution: 0.2520938; step at stop 1.6e-05; 242s
+  parabola beta(<ss>) through the last 8 points: turning point at beta = 0.2530026, <ss> = 0.57080
+
+=== disk(3): 768 unknowns
+  beta        <ss>      d<ss>/dbeta  min theta (cluster)   h/m        posdef
+  0.2270000  0.418605       3.98    1.83e-06 (13)        +0.22611   True
+  0.2290000  0.427074       4.23    1.67e-06 (13)        +0.20971   True
+  0.2310000  0.436277       4.60    1.52e-06 (13)        +0.19440   True
+  0.2330000  0.446703       5.21    1.34e-06 (13)        +0.18029   True
+  0.2350000  0.460069       6.68    1.12e-06 (13)        +0.16770   True
+  0.2355000  0.464932       9.73    1.04e-06 (13)        +0.16493   True
+  0.2357500  0.468466      14.13    9.81e-07 (13)        +0.16371   True
+  0.2358125  0.469799      21.34    9.58e-07 (13)        +0.16346   True
+  0.2358438  0.470732      29.84    9.42e-07 (13)        +0.16336   True
+  0.2358594  0.471414      43.66    9.29e-07 (13)        +0.16333   True
+
+===== out_failures_upper.txt =====
+
+=== box(3,4): 1445 unknowns
+  start from the two-phase mixture at beta = 0.3: not converged  [4s]
+  start from the two-phase mixture at beta = 0.28: not converged  [9s]
+  start from the two-phase mixture at beta = 0.27: not converged  [14s]
+  start from the two-phase mixture at beta = 0.26: not converged  [19s]
+
+=== row of 3 hexagons: 1829 unknowns
+  start from the two-phase mixture at beta = 0.3: not converged  [4s]
+  start from the two-phase mixture at beta = 0.28: not converged  [9s]
+  start from the two-phase mixture at beta = 0.27: not converged  [22s]
+  start from the two-phase mixture at beta = 0.26: not converged  [54s]
+
+=== disk(3): 768 unknowns
+  start from the two-phase mixture at beta = 0.3: not converged  [2s]
+  start from the two-phase mixture at beta = 0.28: not converged  [5s]
+  start from the two-phase mixture at beta = 0.27: not converged  [16s]
+  start from the two-phase mixture at beta = 0.26: not converged  [27s]
+
+===== out_failures_ordered.txt =====
+
+=== box(3,4): 1445 unknowns
+  ordered, triangle spread, beta = 0.3: not converged
+  ordered, triangle spread, beta = 0.28: not converged
+
+=== row of 3 hexagons: 1829 unknowns
+  ordered, triangle spread, beta = 0.3: not converged
+  ordered, triangle spread, beta = 0.28: not converged
+
+=== disk(3): 768 unknowns
+  ordered, triangle spread, beta = 0.3: not converged
+  ordered, triangle spread, beta = 0.28: not converged
+
+=== box(3,3): 120 unknowns
+  ordered, triangle spread, beta = 0.3: m = 0.869621, beta f = -0.93698090, posdef True
+  ordered, triangle spread, beta = 0.28: m = 0.743135, beta f = -0.89071397, posdef True
+  ordered branch going down:
+  beta      m         <ss>      beta f        beta f (symmetric)  f_ord - f_sym
+  0.298000  0.862513  0.806218  -0.93212221  
+  0.296000  0.854720  0.798760  -0.92730707  
+  0.294000  0.846127  0.790875  -0.92253794  
+  0.292000  0.836589  0.782516  -0.91781752  
+  0.290000  0.825918  0.773632  -0.91314880  
+  0.288000  0.813870  0.764161  -0.90853511  
+  0.286000  0.800119  0.754026  -0.90398019  
+  0.284000  0.784218  0.743134  -0.89948830  
+  0.282000  0.765534  0.731366  -0.89506433  
+  0.280000  0.743135  0.718567  -0.89071397  -0.88943307         -1.28e-03
+  0.278000  0.715585  0.704532  -0.88644400  -0.88544404         -1.00e-03
+  0.276000  0.680522  0.688978  -0.88226262  -0.88153832         -7.24e-04
+  0.274000  0.633717  0.671491  -0.87818012  -0.87771253         -4.68e-04
+  0.272000  0.566544  0.651436  -0.87420984  -0.87396366         -2.46e-04
+  0.271000  0.519619  0.640140  -0.87227223  
+  0.270000  0.456958  0.627750  -0.87037009  -0.87028900         -8.11e-05
+  0.269500  0.416237  0.621061  -0.86943344  
+  0.269000  0.365455  0.613986  -0.86850710  
+  0.268500  0.298142  0.606469  -0.86759170  
+  0.268250  0.253702  0.602524  -0.86713832  
+  0.268000  0.195370  0.598442  -0.86668795  -0.86668602         -1.93e-06
+  0.267875  0.156167  0.596346  -0.86646392  
+  0.267750  0.100580  0.594211  -0.86624069  
+  0.267688  0.052802  0.593129  -0.86612938  
+  0.267672  0.030631  0.592857  -0.86610163  
+  0.267664  0.003197  0.592721  -0.86608776  
+  ordered branch followed down to beta = 0.267664 (m = 0.00320); symmetric branch exists up to beta = 0.280  [1s]
+

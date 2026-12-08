@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cvm-bulk"
+version = "0.4.0"
+description = "Cluster variation method for the homogeneous phase of the Ising model on the square, triangular and simple cubic lattices"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "E. V. Votyakov" }]
+dependencies = ["numpy", "scipy"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["cvm_bulk"]
+
+[tool.setuptools.package-data]
+cvm_bulk = ["libcvm_kernel.*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[project.urls]
+Repository = "https://github.com/karaul/cvm-bulk"
