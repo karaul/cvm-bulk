@@ -1,0 +1,38 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    name: Python ${{ matrix.python-version }}, ${{ matrix.kernel }} kernel
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # no Python 3.9 builds for ubuntu-latest (26.04)
+          - { python-version: "3.9", os: ubuntu-24.04, kernel: numpy }
+          - { python-version: "3.14", os: ubuntu-latest, kernel: numpy }
+          - { python-version: "3.14", os: ubuntu-latest, kernel: c }
+          - { python-version: "3.14", os: ubuntu-latest, kernel: fortran }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: python -m pip install -e ".[test]"
+      - name: Build the compiled kernel
+        if: matrix.kernel != 'numpy'
+        run: |
+          if [ "${{ matrix.kernel }}" = fortran ] && ! command -v gfortran > /dev/null; then
+            sudo apt-get update -q && sudo apt-get install -y -q gfortran
+          fi
+          python native/build.py ${{ matrix.kernel }}
+          python -c "from cvm_bulk import CVM, Lattice, rect; print(CVM([rect(2, 2)], Lattice(2, 'D4'), engine='${{ matrix.kernel }}').kernel.name)"
+      - name: Tests
+        run: pytest -q

@@ -1,5 +1,8 @@
 # cvm-bulk
 
+[![tests](https://github.com/karaul/cvm-bulk/actions/workflows/tests.yml/badge.svg)](https://github.com/karaul/cvm-bulk/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Cluster variation method (CVM) for the homogeneous phase of the Ising model / lattice gas
 on the square (2D), triangular (2D) and simple cubic (3D) lattices, for an arbitrary set of basic
 clusters. One code serves all three lattices.
