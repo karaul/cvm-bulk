@@ -108,7 +108,9 @@ def test_full_jacobian_newton(engine):
         assert b.info["positive_definite"] is True
         assert np.abs(a.xi - b.xi).max() < 1e-9 and abs(a.beta_f - b.beta_f) < 1e-12 and abs(a.h - b.h) < 1e-9
     bc_k, _ = critical_point(m, 0.30); bc_f, _ = critical_point(m, 0.30, method="full")
-    assert abs(bc_k - bc_f) < 1e-9
+    # точность K_c ограничена точностью поля: при m = 1e-4 и невязке 1e-11 шум h/m около 1e-7,
+    # и деление пополам у самой критической точки идет по шуму (на Linux методы расходятся на 2e-8)
+    assert abs(bc_k - bc_f) < 2e-7
     sym = m.solve(0.46); x = sym.xi.copy(); x[1] = 1e-3          # рядом с неустойчивым симметричным решением
     b = m.solve(0.46, xi0=x, method="full")
     assert b.converged and abs(b.m) < 1e-9 and b.info["positive_definite"] is False and b.residual < 1e-10

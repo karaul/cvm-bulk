@@ -207,7 +207,7 @@ Scripts in `examples/` print their results; the stored output is in `examples/ou
 
     pytest -q
 
-49 tests with the compiled kernel, 28 without it (the kernel-dependent tests run once per kernel),
+51 tests with the compiled kernel, 29 without it (the kernel-dependent tests run once per kernel),
 about half a minute to two minutes: the triangular lattice (symmetry group D6, shapes, critical points against the
 exact solution; `tests/test_triangular.py`), critical points in 2D (2×2, star + 2×2, 3×3, 3×4 without corners,
 4×4 without corners) and in 3D (pair, square, cube, star + cube, compared with Table I of
