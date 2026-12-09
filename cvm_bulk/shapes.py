@@ -101,3 +101,41 @@ def to_tikz(cells, scale=None, command="tricluster"):
     cells = sorted(tuple(c) for c in cells)
     opt = f"[{scale}]" if scale is not None else ""
     return "\\" + command + opt + "{" + ",".join(f"{x}/{y}" for x, y in cells) + "}"
+
+
+def _fits(S, T):
+    """Помещается ли кластер S в кластер T сдвигом."""
+    S = [tuple(c) for c in S]; T = {tuple(c) for c in T}
+    for t in T:
+        d = tuple(a - b for a, b in zip(t, S[0]))
+        if all(tuple(a + b for a, b in zip(c, d)) in T for c in S):
+            return True
+    return False
+
+
+def overlap(A, B):
+    """Набор перекрытий двух наборов базисных кластеров: максимальные пересечения кластеров A (во всех сдвигах)
+    с кластерами B, с точностью до сдвига. A и B - списки кластеров во всех нужных ориентациях
+    (их дает Lattice.symmetrized или CVM.basics).
+
+    Тождество перекрытий: для любых двух наборов энтропии приближений связаны равенством
+        s[A + B] = s[A] + s[B] - s[overlap(A, B)],
+    откуда в первом порядке ошибка[A + B] = ошибка[A] + ошибка[B] - ошибка[overlap(A, B)].
+    Пример: overlap([rect(2, 4)], [[(c[1], c[0]) for c in rect(2, 4)]]) - квадрат 2x2."""
+    found = set()
+    for a in A:
+        a = [tuple(c) for c in a]
+        for b in B:
+            bs = {tuple(c) for c in b}
+            for ca in a:
+                for cb in bs:
+                    d = tuple(q - p for p, q in zip(ca, cb))
+                    inter = [c for c in (tuple(p + q for p, q in zip(x, d)) for x in a) if c in bs]
+                    if inter:
+                        lo = [min(c[i] for c in inter) for i in range(len(inter[0]))]
+                        found.add(tuple(sorted(tuple(p - q for p, q in zip(c, lo)) for c in inter)))
+    keep = []
+    for S in sorted(found, key=len, reverse=True):
+        if not any(_fits(S, T) for T in keep):
+            keep.append(S)
+    return [list(S) for S in keep]

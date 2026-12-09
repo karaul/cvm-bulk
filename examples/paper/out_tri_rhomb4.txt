@@ -1,0 +1,30 @@
+# python paper_tri_rhomb4.py . 0.35 0.01
+rhombus 4x4: unknowns 14121, kernel native (c), tables 1 s
+beta = 0.28000 (chain): m = 0.73219781 (exact 0.73105165), beta f = -0.8907354846, max|R| = 2e-12, CG 3286, 6 s
+beta = 0.29000: m = 0.82477222 (exact 0.82514538), beta f = -0.9131508132, max|R| = 1e-11, min theta = 1.0e-10, Newton 11, CG 4574, start previous, 6 s
+beta = 0.30000: m = 0.86948447 (exact 0.86959604), beta f = -0.9369803833, max|R| = 3e-11, min theta = 1.2e-10, Newton 10, CG 5403, start previous, 8 s
+beta = 0.31000: m = 0.89762959 (exact 0.89766169), beta f = -0.9618543414, max|R| = 1e-10, min theta = 2.6e-11, Newton 12, CG 6400, start previous, 9 s
+beta = 0.32000: m = 0.91739186 (exact 0.91740154), beta f = -0.9875438970, max|R| = 3e-10, min theta = 1.6e-12, Newton 16, CG 8282, start previous, 11 s
+beta = 0.33000: m = 0.93211096 (exact 0.93211402), beta f = -1.0138890645, max|R| = 2e-09, min theta = 1.5e-14, Newton 25, CG 13000, start previous, 20 s
+beta = 0.34000: m = 0.94348544 (exact 0.94348644), beta f = -1.0407709002, max|R| = 3e-09, min theta = 2.2e-14, Newton 32, CG 16500, start previous, 24 s
+beta = 0.35000: m = 0.95250012 (exact 0.95250046), beta f = -1.0680976556, max|R| = 4e-09, min theta = 1.5e-18, Newton 50, CG 25500, start previous, 38 s
+total 122 s
+
+# python paper_tri_rhomb4.py . 0.35 0.005   (half step: the same magnetization and free energy at beta = 0.35)
+rhombus 4x4: unknowns 14121, kernel native (c), tables 0 s
+beta = 0.28000 (chain): m = 0.73219781 (exact 0.73105165), beta f = -0.8907354846, max|R| = 2e-12, CG 3286, 6 s
+beta = 0.28500: m = 0.78913342 (exact 0.78964364), beta f = -0.9017332944, max|R| = 6e-12, min theta = 6.0e-10, Newton 7, CG 2735, start previous, 3 s
+beta = 0.29000: m = 0.82477222 (exact 0.82514538), beta f = -0.9131508132, max|R| = 7e-12, min theta = 3.6e-10, Newton 7, CG 3262, start previous, 4 s
+beta = 0.29500: m = 0.85012594 (exact 0.85033446), beta f = -0.9249167054, max|R| = 1e-11, min theta = 1.4e-10, Newton 10, CG 5176, start previous, 7 s
+beta = 0.30000: m = 0.86948447 (exact 0.86959604), beta f = -0.9369803833, max|R| = 4e-11, min theta = 8.0e-11, Newton 10, CG 5377, start previous, 7 s
+beta = 0.30500: m = 0.88493143 (exact 0.88499100), beta f = -0.9493032158, max|R| = 6e-11, min theta = 3.7e-11, Newton 11, CG 5994, start previous, 8 s
+beta = 0.31000: m = 0.89762959 (exact 0.89766169), beta f = -0.9618543414, max|R| = 7e-11, min theta = 1.5e-11, Newton 11, CG 5984, start previous, 8 s
+beta = 0.31500: m = 0.90829300 (exact 0.90831052), beta f = -0.9746083553, max|R| = 2e-10, min theta = 1.0e-11, Newton 13, CG 7000, start previous, 9 s
+beta = 0.32000: m = 0.91739186 (exact 0.91740154), beta f = -0.9875438970, max|R| = 3e-10, min theta = 1.7e-12, Newton 15, CG 8000, start previous, 11 s
+beta = 0.32500: m = 0.92525251 (exact 0.92525792), beta f = -1.0006427234, max|R| = 4e-10, min theta = 6.1e-13, Newton 16, CG 8422, start previous, 11 s
+beta = 0.33000: m = 0.93211096 (exact 0.93211402), beta f = -1.0138890645, max|R| = 7e-10, min theta = 1.3e-12, Newton 20, CG 10500, start secant, 13 s
+beta = 0.33500: m = 0.93814352 (exact 0.93814526), beta f = -1.0272691580, max|R| = 1e-09, min theta = 9.6e-13, Newton 24, CG 12500, start secant, 17 s
+beta = 0.34000: m = 0.94348544 (exact 0.94348644), beta f = -1.0407709002, max|R| = 2e-09, min theta = 1.2e-13, Newton 21, CG 11000, start secant, 15 s
+beta = 0.34500: m = 0.94824275 (exact 0.94824333), beta f = -1.0543835775, max|R| = 3e-09, min theta = 3.2e-15, Newton 33, CG 17000, start secant, 22 s
+beta = 0.35000: m = 0.95250012 (exact 0.95250046), beta f = -1.0680976556, max|R| = 4e-09, min theta = 2.1e-15, Newton 36, CG 18500, start secant, 28 s
+total 168 s

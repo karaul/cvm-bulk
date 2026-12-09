@@ -109,7 +109,9 @@ def branch(beta, keep=False):
         s2 = newton(beta, 2 * (th + st) - 1, guess)
         # ветвь должна меняться непрерывно: поправка корректора должна быть мала по сравнению с шагом
         # предиктора, иначе это переход на другую ветвь, и шаг дробится
-        if s2 is None or np.linalg.norm(s2["xi"] - guess) > 1.0 * np.linalg.norm(guess - s["xi"]) + 1e-6:
+        # сравниваются только неизвестные (типы 2..T): намагниченность задана, и ее изменение в норму не входит;
+        # порог 0.25 шага предиктора (при пороге 1 узкая складка перескакивается, и порог зависит от шага)
+        if s2 is None or np.linalg.norm(s2["xi"][2:] - guess[2:]) > 0.25 * np.linalg.norm(guess[2:] - s["xi"][2:]) + 1e-6:
             step *= 0.5; continue
         th += st; s = s2; pts.append((th, s["h"], s["eig_min"], s["min_theta"], s["q"])); step = min(step * 1.5, DTH)
         if keep:

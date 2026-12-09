@@ -1,0 +1,12 @@
+  K     n   delta_n = I(ends | between)   tanh^8(K)/2     beta f_n - beta f_(n+1)
+ 0.05   2   1.9596e-11                 1.9402e-11       3.9291e-11   ratio gain/delta 2.005
+ 0.05   3   4.9294e-14                 nan       9.8588e-14   ratio gain/delta 2.000
+ 0.10   2   5.0671e-09                 4.8687e-09       1.0238e-08   ratio gain/delta 2.020
+ 0.10   3   5.2386e-11                 nan       1.0584e-10   ratio gain/delta 2.020
+ 0.20   2   1.3499e-06                 1.1516e-06       2.8187e-06   ratio gain/delta 2.088
+ 0.20   3   6.1678e-08                 nan       1.2878e-07   ratio gain/delta 2.088
+ 0.30   2   3.6916e-05                 2.5932e-05       8.2179e-05   ratio gain/delta 2.226
+ 0.30   3   4.4940e-06                 nan       9.9923e-06   ratio gain/delta 2.223
+ 0.40   2   3.9936e-04                 2.1716e-04       9.9496e-04   ratio gain/delta 2.491
+ 0.40   3   1.1147e-04                 nan       2.7580e-04   ratio gain/delta 2.474
+K = 0.30, h = 0.1 (beta h = 0.03), n = 2: delta = 3.169e-05

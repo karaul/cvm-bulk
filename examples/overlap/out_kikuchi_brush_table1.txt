@@ -1,0 +1,44 @@
+# python run_kikuchi_brush_table1.py
+      basic cluster                     unknowns   K_c (*)       H = exp(2 K_c)   [beta f - exact](K = 0.30) * 1e6   Table I
+A1    bond (Bethe)                          2     0.346573590   2.000000       +8730.3506                H = 2
+A2    angle, old factor                     4     0.346573590   2.000000       +8730.3506                H_A2 = H_A1
+A3    angle, with the diagonal pair         4     none: the disordered solution ends at K = 0.236852, H = 1.605933 (turning point,     H_A1 < H_A3 < H_A4
+                                                 smallest eigenvalue of the even block 3e-08, of the odd block 0.226)
+A4    square                                5     0.412257957   2.280776         +93.8262                H = (5 + sqrt 17)/4 = 2.28078
+A5    two squares, isotropic               19     0.424046590   2.335190         -77.2802                H_A4 < H_A5 < H_A6
+A6    nine points                          85     0.426203144   2.345283          +1.4813                H_A4 < H_A6
+B1    bond                                  2     0.346573590   2.000000       +8730.3506                H_B1 = H_A1
+B2    V                                     4     0.412257957   2.280776         +93.8262                H_B2 = H_A4
+B3    zigzag of 4 points                    7     0.412257957   2.280776         +93.8262                H_B3 = H_B2
+B4    W                                    13     0.422863313   2.329670          +4.0334                H_B2 < H_B4 ?= H_A6; Table VII: 2.32969
+C1    square                                6     0.412257957   2.280776         +93.8262                H_C1 = H_A4 = H_B2
+C2    two squares, one orientation         20     0.420852342   2.320319         +11.6467                H_A5 < H_C2 ?= H_A6
+C2s   the same, all subclusters relate     19     0.420842344   2.320273         +11.6475                
+      (the same, all subclusters related by a symmetry of the lattice taken equal)
+(*) the point where the susceptibility of the disordered state diverges, det M = 0
+
+exact: K_c = 0.440686794, H = 1 + sqrt 2 = 2.414214
+
+A3 in detail.  Disordered state, x and y the correlations of nearest and of second neighbours:
+   y^2 + y = 2 x^2,   K = ln[(1 + y + 2x)/(1 + y - 2x)] - (3/2) ln[(1 + x)/(1 - x)]
+   K(x) has a maximum at x = sqrt(10)/8, y = 1/4:  K_max = ln[(5 + sqrt 10)/(5 - sqrt 10)] - (3/2) ln[(8 + sqrt 10)/(8 - sqrt 10)] = 0.236852296,  H = exp(2 K_max) = 1.605933
+   check with the general code on 197 points of the curve: largest residual 2e-14; largest K on the grid 0.236852;
+   smallest eigenvalue of the odd block along the whole curve 0.2258 > 0: the susceptibility stays finite, there is no Curie point
+   stationary points with all four variables free (h = 0), 2000 random starts at each K:
+      K = 0.2000: m = 0.0000, x = +0.54228 (not a minimum); m = 0.0000, x = +0.24612 (minimum); m = 0.0000, x = -0.83924 (not a minimum)
+      K = 0.2300: m = 0.0000, x = +0.45922 (not a minimum); m = 0.0000, x = +0.33106 (minimum); m = 0.0000, x = -0.84948 (not a minimum)
+      K = 0.2400: m = 0.0000, x = -0.85272 (not a minimum)
+      K = 0.3000: m = 0.0000, x = -0.87064 (not a minimum)
+      K = 0.3466: m = 0.0000, x = -0.88290 (not a minimum)
+      K = 0.4123: m = 0.0000, x = -0.89810 (not a minimum)
+      K = 0.5000: m = 0.0000, x = -0.91520 (not a minimum)
+      K = 0.6000: m = 0.0000, x = -0.93109 (not a minimum)
+   sum of the exponents (entropy, in units of ln 2 per site, given to the mixture of the two fully ordered states): A1 -1, A2 -1, A3 +1, A4 +0, A5 +0, A6 +0, B1 -1, B2 +0, B3 +0, B4 +0, C1 +0, C2 +0, C2s +0
+
+A5 in detail.  Field h/m (in units of J) needed to hold the magnetization m; the ordered solution is a zero at m > 0:
+   K - K_c = -1e-03: h/m = +2.370e-03 at m = 0.01; largest value +4.916e-03 at m = 0.238; zeros at m = []; solution at fixed m exists up to m = 0.262
+   K - K_c = +1e-04: h/m = -2.401e-04 at m = 0.01; largest value +9.440e-04 at m = 0.191; zeros at m = [0.0725, 0.2274]; solution at fixed m exists up to m = 0.238
+   K - K_c = +3e-04: h/m = -7.352e-04 at m = 0.01; largest value +2.577e-04 at m = 0.184; zeros at m = [0.1374, 0.2075]; solution at fixed m exists up to m = 0.233
+   K - K_c = +4e-04: h/m = -9.853e-04 at m = 0.01; largest value -8.085e-05 at m = 0.177; zeros at m = []; solution at fixed m exists up to m = 0.228
+   K - K_c = +1e-03: h/m = -2.525e-03 at m = 0.01; largest value -2.066e-03 at m = 0.148; zeros at m = []; solution at fixed m exists up to m = 0.215
+   the two zeros merge, and the ordered solution ends, at K = K_c + 3.76e-04 = 0.424423, m = 0.180

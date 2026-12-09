@@ -1,0 +1,42 @@
+# python paper_2d_branch.py 4 5 auto .
+# Two sessions, appended by the script to the same log.  First session: walk in K and ladder in the fixed
+# magnetization (run with an earlier final stage, a direct h = 0 solve from the interpolated magnetization, which
+# was stopped by hand after 25 minutes).  Second session: the script as stored here, resumed from the saved states;
+# the root of the field is found by the secant rule at fixed magnetization and the h = 0 solution starts from it.
+=== 4x5: unknowns 233185, kernel native (c), tables 2 s
+    K = 0.4000000, m fixed 0.000100: h/m = +3.9653e-02  Newton 25  CG 2038  max|R| = 3e-11  (104 s)
+    K = 0.4100000, m fixed 0.000100: h/m = +2.3326e-02  Newton 6  CG 1042  max|R| = 9e-11  (54 s)
+    K = 0.4200000, m fixed 0.000100: h/m = +1.0761e-02  Newton 6  CG 1282  max|R| = 3e-10  (66 s)
+    K = 0.4300000, m fixed 0.000100: h/m = +1.8068e-03  Newton 6  CG 1666  max|R| = 3e-10  (83 s)
+    K = 0.4400000, m fixed 0.000100: h/m = -3.7221e-03  Newton 6  CG 2154  max|R| = 5e-10  (107 s)
+    K = 0.4406868, m fixed 0.000100: h/m = -3.9826e-03  Newton 4  CG 1932  max|R| = 8e-11  (93 s)
+    K = 0.4406868, m fixed 0.050000: h/m = -3.9831e-03  Newton 3  CG 1453  max|R| = 7e-10  (68 s)
+    K = 0.4406868, m fixed 0.100000: h/m = -3.9840e-03  Newton 3  CG 1496  max|R| = 8e-10  (72 s)
+    K = 0.4406868, m fixed 0.150000: h/m = -3.9842e-03  Newton 4  CG 1652  max|R| = 6e-10  (76 s)
+    K = 0.4406868, m fixed 0.225000: h/m = -3.9775e-03  Newton 4  CG 1748  max|R| = 8e-10  (89 s)
+    K = 0.4406868, m fixed 0.337500: h/m = -3.9144e-03  Newton 5  CG 2033  max|R| = 8e-10  (103 s)
+    K = 0.4406868, m fixed 0.421875: h/m = -3.7426e-03  Newton 6  CG 2792  max|R| = 1e-10  (134 s)
+    K = 0.4406868, m fixed 0.527344: h/m = -3.0327e-03  Newton 7  CG 3445  max|R| = 3e-10  (180 s)
+    K = 0.4406868, m fixed 0.659180: no solution (0 s)
+    K = 0.4406868, m fixed 0.593262: h/m = -1.7659e-03  Newton 6  CG 2953  max|R| = 1e-09  (148 s)
+    K = 0.4406868, m fixed 0.714953: no solution (0 s)
+    K = 0.4406868, m fixed 0.654107: h/m = +1.0519e-03  Newton 9  CG 4470  max|R| = 9e-10  (218 s)
+    field changes sign between m = 0.5933 and 0.6541; estimate of the spontaneous magnetization 0.63208
+=== 4x5: unknowns 233185, kernel native (c), tables 1 s
+    K = 0.4000000: saved state reused
+    K = 0.4100000: saved state reused
+    K = 0.4200000: saved state reused
+    K = 0.4300000: saved state reused
+    K = 0.4400000: saved state reused
+    K = 0.4406868, m fixed 0.000100: h/m = -3.9826e-03  Newton 4  CG 1932  max|R| = 8e-11  (100 s)
+    ladder resumed at m = 0.5933
+    K = 0.4406868, m fixed 0.714953: no solution (0 s)
+    K = 0.4406868, m fixed 0.654107: h/m = +1.0519e-03  Newton 9  CG 4470  max|R| = 9e-10  (219 s)
+    field changes sign between m = 0.5933 and 0.6541
+    K = 0.4406868, m fixed 0.632078: h/m = -2.6534e-04  Newton 7  CG 3588  max|R| = 5e-10  (166 s)
+    K = 0.4406868, m fixed 0.636577: h/m = -3.0398e-05  Newton 4  CG 2365  max|R| = 3e-10  (107 s)
+    K = 0.4406868, m fixed 0.637157: h/m = +1.0337e-06  Newton 3  CG 1723  max|R| = 2e-09  (83 s)
+    K = 0.4406868, m fixed 0.637138: h/m = -3.8039e-09  Newton 3  CG 1674  max|R| = 2e-10  (82 s)
+    root of the field: m = 0.6371377 (h/m = -3.8e-09); h = 0 solution from this state
+RESULT 4x5 at K* = 0.4406867935: m = 0.6371378  d_nn = +7.424466e-03  d_diag = +1.049475e-02  beta f = -0.9296430945  max|R| = 4e-10  min theta = 3.1e-15  Newton 1  CG 855  (43 s)
+total 802 s

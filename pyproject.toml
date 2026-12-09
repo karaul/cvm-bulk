@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cvm-bulk"
-version = "0.4.0"
+version = "0.4.2"
 description = "Cluster variation method for the homogeneous phase of the Ising model on the square, triangular and simple cubic lattices"
 readme = "README.md"
 license = { text = "MIT" }

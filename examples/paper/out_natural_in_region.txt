@@ -1,0 +1,10 @@
+2x2, beta J = 0.54000, m = 0.0: Newton: max|R| = 2e-13, theta_AB = 1.019e-02, beta f = -1.0803826172
+   natural iteration, 0 steps: converged True, max|R| = 2.4e-13, smallest probability 2.4e-05, theta_AB = 1.019e-02, beta f = -1.0803826172 [0 s]
+2x2, beta J = 0.56000, m = 0.0: Newton: no solution
+   natural iteration, 1000 steps: converged False, max|R| = 6.4e-02, smallest probability 6.9e-18, theta_AB = 7.571e-09, beta f = -1.1199999994 [0 s]
+   natural iteration, 99000 steps: converged False, max|R| = 6.5e-02, smallest probability 6.9e-18, theta_AB = 7.563e-09, beta f = -1.1199999994, change of beta f per step since 1000 steps: -7.0e-18 [6 s]
+   natural iteration, 100000 steps: converged False, max|R| = 6.5e-02, smallest probability 6.9e-18, theta_AB = 7.563e-09, beta f = -1.1199999994, change of beta f per step since 99000 steps: -9.3e-18 [7 s]
+2x6, beta J = 0.51636, m = 0.0: Newton: no solution
+   natural iteration, 3000 steps: converged False, max|R| = 1.4e-02, smallest probability 6.1e-12, theta_AB = 2.916e-02, beta f = -1.0520905105 [1 s]
+   natural iteration, 29000 steps: converged False, max|R| = 1.4e-02, smallest probability 2.0e-13, theta_AB = 2.306e-02, beta f = -1.0529469418, change of beta f per step since 3000 steps: -3.3e-08 [11 s]
+   natural iteration, 30000 steps: converged False, max|R| = 1.4e-02, smallest probability 1.0e-13, theta_AB = 2.304e-02, beta f = -1.0529501979, change of beta f per step since 29000 steps: -3.3e-09 [11 s]

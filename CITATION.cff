@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it and the articles below."
 title: "cvm-bulk: cluster variation method for the homogeneous phase on the square, triangular and simple cubic lattices"
-version: 0.4.0
+version: 0.4.2
 license: MIT
 repository-code: "https://github.com/karaul/cvm-bulk"
 authors:

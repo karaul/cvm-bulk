@@ -1,0 +1,5 @@
+tri(3): [(0, 0), (1, 0), (1, 1), (2, 0), (2, 1), (2, 2)] unknowns 17
+beta 0.22: m = -0.0000000000  algebraic triangle m = 0.0000000000  S6 - (3Sup + Sdown - 3Sbond) = 4.44e-16   Sup - Sdown = 0.00e+00   beta f = -0.7965995970
+beta 0.26: m = 0.4803730281  algebraic triangle m = 0.4803730281  S6 - (3Sup + Sdown - 3Sbond) = -8.88e-16   Sup - Sdown = 0.00e+00   beta f = -0.8505760137
+beta 0.3: m = 0.8761989606  algebraic triangle m = 0.8761989606  S6 - (3Sup + Sdown - 3Sbond) = 0.00e+00   Sup - Sdown = 0.00e+00   beta f = -0.9368487478
+beta 0.35: m = 0.9527703327  algebraic triangle m = 0.9527703327  S6 - (3Sup + Sdown - 3Sbond) = -5.55e-16   Sup - Sdown = 2.22e-16   beta f = -1.0680878619

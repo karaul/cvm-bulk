@@ -1,46 +1,58 @@
+# python run_isotherm_branch.py n=3
 2x3: K_c = 0.420842, unknowns at fixed m: 18
   beta/K_c   1/beta    branch from small densities                         smallest eigenvalue on the branch (at theta_A)   min theta at the end
   1.200      1.9802    passes to theta_A = 0.99                                 2.63e-02 (0.7550)                 1.8e-07
   1.250      1.9009    passes to theta_A = 0.99                                 2.80e-02 (0.1150)                 2.4e-07
-  1.280      1.8564    passes to theta_A = 0.99                                 2.84e-02 (0.0800)                 2.9e-07
-  1.300      1.8278    passes to theta_A = 0.99                                 2.27e-02 (0.3600)                 3.2e-07
-  1.310      1.8139    passes to theta_A = 0.99                                 1.48e-02 (0.3900)                 3.4e-07
-  1.320      1.8001    ends at theta_A = 0.42327 (mirror branch ends at 0.57673)   7.64e-04 (0.4233)                 8.0e-07
-  1.330      1.7866    ends at theta_A = 0.45608 (mirror branch ends at 0.54392)   9.19e-04 (0.4561)                 4.2e-07
-  1.350      1.7601    ends at theta_A = 0.51771 (mirror branch ends at 0.48229)   2.47e-03 (0.5177)                 1.5e-07
-  1.400      1.6973    ends at theta_A = 0.64272 (mirror branch ends at 0.35728)   5.46e-03 (0.6427)                 2.2e-08
-  the branch stops passing through between beta/K_c = 1.3123 and 1.3125; at 1.3125 it ends at theta_A = 0.3990, h = +0.01019, smallest eigenvalue there 1.2e-04, min theta 1.8e-06
+  1.280      1.8564    passes to theta_A = 0.99                                 2.83e-02 (0.0775)                 2.9e-07
+  1.300      1.8278    passes to theta_A = 0.99                                 2.26e-02 (0.3604)                 3.2e-07
+  1.320      1.8001    ends at theta_A = 0.42327 (mirror branch ends at 0.57673)   1.18e-03 (0.4233)                 8.0e-07
+  1.350      1.7601    ends at theta_A = 0.51771 (mirror branch ends at 0.48229)   3.13e-03 (0.5177)                 1.5e-07
+  1.400      1.6973    ends at theta_A = 0.64272 (mirror branch ends at 0.35728)   1.13e-02 (0.6427)                 2.2e-08
+  1.500      1.5841    ends at theta_A = 0.01757 (mirror branch ends at 0.98243)   4.10e-03 (0.0176)                 9.9e-07
+  the branch stops passing through between beta/K_c = 1.3120 and 1.3122; at 1.3122 it ends at theta_A = 0.3980, h = +0.01016, smallest eigenvalue there 3.1e-04, min theta 1.9e-06
 
+# python run_isotherm_branch.py n=4
 2x4: K_c = 0.425464, unknowns at fixed m: 61
   beta/K_c   1/beta    branch from small densities                         smallest eigenvalue on the branch (at theta_A)   min theta at the end
-  1.200      1.9586    passes to theta_A = 0.99                                 6.37e-03 (0.0850)                 1.6e-09
-  1.220      1.9265    passes to theta_A = 0.99                                 6.02e-03 (0.0650)                 1.8e-09
-  1.240      1.8955    passes to theta_A = 0.99                                 3.94e-03 (0.9050)                 2.0e-09
-  1.260      1.8654    ends at theta_A = 0.05270 (mirror branch ends at 0.94730)   1.90e-04 (0.0527)                 7.3e-08
-  the branch stops passing through between beta/K_c = 1.2402 and 1.2403; at 1.2403 it ends at theta_A = 0.5621, h = +0.01819, smallest eigenvalue there -2.1e+00, min theta 3.0e-13
+  1.200      1.9586    passes to theta_A = 0.99                                 6.36e-03 (0.9163)                 1.6e-09
+  1.250      1.8803    ends at theta_A = 0.06320 (mirror branch ends at 0.93680)   2.82e-04 (0.0632)                 8.2e-08
+  1.280      1.8362    ends at theta_A = 0.04051 (mirror branch ends at 0.95949)   1.26e-04 (0.0405)                 5.7e-08
+  1.300      1.8080    ends at theta_A = 0.03436 (mirror branch ends at 0.96564)   2.47e-04 (0.0344)                 6.9e-08
+  1.320      1.7806    ends at theta_A = 0.03055 (mirror branch ends at 0.96945)   5.35e-04 (0.0305)                 5.6e-08
+  1.350      1.7410    ends at theta_A = 0.02605 (mirror branch ends at 0.97395)   1.17e-03 (0.0260)                 4.0e-08
+  1.400      1.6788    ends at theta_A = 0.02049 (mirror branch ends at 0.97951)   2.33e-03 (0.0205)                 2.1e-08
+  1.500      1.5669    ends at theta_A = 0.01336 (mirror branch ends at 0.98664)   7.26e-03 (0.0134)                 6.0e-09
+  the branch stops passing through between beta/K_c = 1.2402 and 1.2404; at 1.2404 it ends at theta_A = 0.0892, h = +0.01952, smallest eigenvalue there 8.6e-05, min theta 8.5e-08
 
+# python run_isotherm_branch.py n=5 ratios=1.12,1.16,1.18,1.20,1.22 th0=0.03
 2x5: K_c = 0.428341, unknowns at fixed m: 225
   beta/K_c   1/beta    branch from small densities                         smallest eigenvalue on the branch (at theta_A)   min theta at the end
   1.120      2.0845    passes to theta_A = 0.97                                 1.29e-03 (0.6350)                 3.0e-09
-  1.160      2.0126    passes to theta_A = 0.97                                 1.39e-03 (0.9100)                 2.5e-09
-  1.180      1.9785    passes to theta_A = 0.97                                 1.32e-03 (0.9300)                 2.3e-09
-  1.200      1.9455    ends at theta_A = 0.16674 (mirror branch ends at 0.83326)   4.98e-06 (0.1667)                 1.5e-09
-  1.220      1.9136    ends at theta_A = 0.11961 (mirror branch ends at 0.88039)   6.15e-05 (0.1196)                 9.0e-10
-  the branch stops passing through between beta/K_c = 1.1889 and 1.1891; at 1.1891 it ends at theta_A = 0.2483, h = +0.00504, smallest eigenvalue there -1.1e-06, min theta 2.5e-09
+  1.160      2.0126    passes to theta_A = 0.97                                 1.39e-03 (0.9113)                 2.5e-09
+  1.180      1.9785    passes to theta_A = 0.97                                 1.31e-03 (0.0694)                 2.3e-09
+  1.200      1.9455    ends at theta_A = 0.16674 (mirror branch ends at 0.83326)   4.73e-05 (0.1667)                 1.5e-09
+  1.220      1.9136    ends at theta_A = 0.11961 (mirror branch ends at 0.88039)   9.70e-05 (0.1196)                 9.1e-10
+  the branch stops passing through between beta/K_c = 1.1889 and 1.1891; at 1.1891 it ends at theta_A = 0.2483, h = +0.00504, smallest eigenvalue there 1.0e-05, min theta 2.5e-09
 
+# python run_isotherm_branch.py n=k1+2x2
 k1+2x2: K_c = 0.419035, unknowns at fixed m: 10
   beta/K_c   1/beta    branch from small densities                         smallest eigenvalue on the branch (at theta_A)   min theta at the end
   1.200      1.9887    passes to theta_A = 0.99                                 4.83e-02 (0.6900)                 2.5e-08
-  1.240      1.9245    passes to theta_A = 0.99                                 4.47e-02 (0.2300)                 2.8e-08
-  1.260      1.8940    passes to theta_A = 0.99                                 1.20e-02 (0.2750)                 3.0e-08
+  1.250      1.9091    passes to theta_A = 0.99                                 3.95e-02 (0.7550)                 2.9e-08
   1.280      1.8644    ends at theta_A = 0.16702 (mirror branch ends at 0.83298)   2.18e-02 (0.1500)                 3.3e-12
-  the branch stops passing through between beta/K_c = 1.2605 and 1.2606; at 1.2606 it ends at theta_A = 0.4184, h = +0.01342, smallest eigenvalue there -2.7e-04, min theta 3.8e-07
+  1.300      1.8357    ends at theta_A = 0.11585 (mirror branch ends at 0.88415)   2.59e-02 (0.1063)                 4.7e-12
+  1.320      1.8079    ends at theta_A = 0.08641 (mirror branch ends at 0.91359)   2.62e-02 (0.0817)                 1.2e-11
+  1.350      1.7677    ends at theta_A = 0.05975 (mirror branch ends at 0.94025)   2.19e-02 (0.0575)                 1.1e-11
+  1.400      1.7046    ends at theta_A = 0.03604 (mirror branch ends at 0.96396)   1.33e-03 (0.0360)                 9.3e-09
+  1.500      1.5910    ends at theta_A = 0.01994 (mirror branch ends at 0.98006)   6.66e-03 (0.0199)                 5.6e-06
+  the branch stops passing through between beta/K_c = 1.2605 and 1.2607; at 1.2607 it ends at theta_A = 0.2730, h = +0.01428, smallest eigenvalue there 4.3e-05, min theta 1.5e-05
 
+# python run_isotherm_branch.py n=3x3 ratios=1.15,1.20,1.22,1.25 th0=0.03
 3x3: K_c = 0.426203, unknowns at fixed m: 84
   beta/K_c   1/beta    branch from small densities                         smallest eigenvalue on the branch (at theta_A)   min theta at the end
   1.150      2.0403    passes to theta_A = 0.97                                 4.26e-03 (0.2250)                 3.4e-09
-  1.190      1.9717    passes to theta_A = 0.97                                 4.31e-03 (0.9150)                 2.9e-09
-  1.210      1.9391    passes to theta_A = 0.97                                 4.04e-03 (0.0650)                 2.6e-09
-  1.230      1.9076    ends at theta_A = 0.18028 (mirror branch ends at 0.81972)   3.22e-05 (0.1803)                 1.6e-09
-  the branch stops passing through between beta/K_c = 1.2173 and 1.2175; at 1.2175 it ends at theta_A = 0.2620, h = +0.00459, smallest eigenvalue there 1.8e-05, min theta 2.8e-09
+  1.200      1.9552    passes to theta_A = 0.97                                 4.19e-03 (0.9272)                 2.8e-09
+  1.220      1.9232    ends at theta_A = 0.22771 (mirror branch ends at 0.77229)   1.21e-04 (0.2277)                 2.3e-09
+  1.250      1.8770    ends at theta_A = 0.13617 (mirror branch ends at 0.86383)   -9.61e-03 (0.0607)                 1.1e-11
+  the branch stops passing through between beta/K_c = 1.2173 and 1.2175; at 1.2175 it ends at theta_A = 0.2620, h = +0.00459, smallest eigenvalue there 5.0e-05, min theta 2.8e-09
 

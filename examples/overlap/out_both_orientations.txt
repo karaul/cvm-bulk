@@ -1,0 +1,35 @@
+# python run_both_orientations.py 2 3
+2x3 in both orientations: unknowns 19, entropy per site +2 S[6] -3 S[4] -2 S[3] +4 S[2] -1 S[1]
+susceptibility of the disordered state diverges at K_c = 0.424046590, H = exp(2 K_c) = 2.335190
+disordered solution: last point K = 0.4427713, h/m = -2.13e+02  (the solution ends)
+ordered solution followed upwards in K:
+   K = 0.42409659 (K_c + 5e-05): m = 0.050605
+   K = 0.42410909: m = 0.056758 (exact 0.000000), <ss> = 0.644669, dm/dK =     492.2
+   K = 0.42415909: m = 0.077213 (exact 0.000000), <ss> = 0.645597, dm/dK =     374.6
+   K = 0.42420909: m = 0.094322 (exact 0.000000), <ss> = 0.646597, dm/dK =     327.4
+   K = 0.42425909: m = 0.110010 (exact 0.000000), <ss> = 0.647696, dm/dK =     308.2
+   K = 0.42430909: m = 0.125385 (exact 0.000000), <ss> = 0.648946, dm/dK =     309.8
+   K = 0.42435909: m = 0.141731 (exact 0.000000), <ss> = 0.650466, dm/dK =     343.1
+   K = 0.42440909: m = 0.163241 (exact 0.000000), <ss> = 0.652778, dm/dK =     529.9
+   K = 0.42442237: m = 0.176294 (exact 0.000000), <ss> = 0.654358, dm/dK =    2382.9
+   K = 0.42442274: m = 0.178541 (exact 0.000000), <ss> = 0.654644, dm/dK =   20238.5
+end of the ordered solution: K = 0.4244227 = K_c + 3.762e-04, m = 0.1788; largest m on the branch 0.1788 at K = 0.424423
+
+# python run_both_orientations.py 3 4
+3x4 in both orientations: unknowns 898, entropy per site +2 S[12] -3 S[9] -2 S[8] +4 S[6] -1 S[4]
+susceptibility of the disordered state diverges at K_c = 0.438172817, H = exp(2 K_c) = 2.402105
+disordered solution: last point K = 0.4414778, h/m = -2.66e-04  (the solution ends)
+ordered solution followed upwards in K:
+   K = 0.43822282 (K_c + 5e-05): m = 0.060345
+   K = 0.43823532: m = 0.067439 (exact 0.000000), <ss> = 0.689225, dm/dK =     567.5
+   K = 0.43873532: m = 0.198851 (exact 0.000000), <ss> = 0.693001, dm/dK =     170.8
+   K = 0.43923532: m = 0.268454 (exact 0.000000), <ss> = 0.696657, dm/dK =     117.0
+   K = 0.43973532: m = 0.319568 (exact 0.000000), <ss> = 0.700199, dm/dK =      90.4
+   K = 0.44023532: m = 0.360143 (exact 0.000000), <ss> = 0.703635, dm/dK =      73.3
+   K = 0.44073532: m = 0.393415 (exact 0.391226), <ss> = 0.706975, dm/dK =      60.6
+   K = 0.44123532: m = 0.420993 (exact 0.529555), <ss> = 0.710230, dm/dK =      50.2
+   K = 0.44173532: m = 0.443602 (exact 0.573999), <ss> = 0.713417, dm/dK =      40.5
+   K = 0.44223532: m = 0.461020 (exact 0.602430), <ss> = 0.716567, dm/dK =      28.8
+   K = 0.44273532: m = 0.469627 (exact 0.623628), <ss> = 0.719778, dm/dK =      -2.0
+   K = 0.44292765: m = 0.456735 (exact 0.630567), <ss> = 0.721310, dm/dK =   -4329.9
+end of the ordered solution: K = 0.4429277 = K_c + 4.755e-03, m = 0.4564; largest m on the branch 0.4697 at K = 0.442710

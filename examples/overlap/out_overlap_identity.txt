@@ -1,0 +1,76 @@
+
+exact beta f at beta J = 0.3: -0.7905590710
+
+=== 3x3 without a corner (4 or.) + 2x4 (one or.)
+    C: 1 maximal overlap(s), sites [6];  s[C] = +1 S[6] -1 S[4] -1 S[3] +1 S[2]
+    err[A] =   +1.4754   err[B] =   +1.6552   err[C] =  +11.6475   forecast =   -8.5169   err[A+B] =   -9.1881   second order = -0.6712
+    identity at xi*: F_AB - F_A - F_B + F_C = -3.33e-16   [F_A - f_A = +0.2785, F_B - f_B = +0.2012, F_C - f_C = +1.1509]  (1e-6)
+
+=== 3x3 without a corner (4 or.) + 2x4 + 4x2
+    C: 2 maximal overlap(s), sites [6];  s[C] = +2 S[6] -3 S[4] -2 S[3] +4 S[2] -1 S[1]
+    err[A] =   +1.4754   err[B] =  -99.2424   err[C] =  -77.2802   forecast =  -20.4867   err[A+B] =  -20.4259   second order = +0.0608
+    identity at xi*: F_AB - F_A - F_B + F_C = +3.77e-15   [F_A - f_A = +1.1847, F_B - f_B = +3.8339, F_C - f_C = +4.9579]  (1e-6)
+
+=== cross 4x4 + 3x3
+    C: 4 maximal overlap(s), sites [8];  s[C] = +4 S[8] -4 S[7] -2 S[7] -2 S[6] +4 S[6] -1 S[5] +1 S[4]
+    err[A] =   +0.1207   err[B] =   +1.4812   err[C] =   +1.4754   forecast =   +0.1264   err[A+B] =   +0.1264   second order = +0.0000
+    identity at xi*: F_AB - F_A - F_B + F_C = +9.99e-16   [F_A - f_A = +0.0000, F_B - f_B = +0.0577, F_C - f_C = +0.0577]  (1e-6)
+
+=== 2x3 + 3x2 (both orientations)
+    C: 1 maximal overlap(s), sites [4];  s[C] = +1 S[4] -2 S[2] +1 S[1]
+    err[A] =  +11.6475   err[B] =  +11.6475   err[C] =  +93.8261   forecast =  -70.5312   err[A+B] =  -77.2802   second order = -6.7491
+    identity at xi*: F_AB - F_A - F_B + F_C = +7.77e-16   [F_A - f_A = +3.8051, F_B - f_B = +3.8051, F_C - f_C = +14.3592]  (1e-6)
+
+=== 2x4 + 4x2 (both orientations)
+    C: 1 maximal overlap(s), sites [4];  s[C] = +1 S[4] -2 S[2] +1 S[1]
+    err[A] =   +1.6552   err[B] =   +1.6552   err[C] =  +93.8261   forecast =  -90.5157   err[A+B] =  -99.2424   second order = -8.7266
+    identity at xi*: F_AB - F_A - F_B + F_C = -6.66e-16   [F_A - f_A = +5.0126, F_B - f_B = +5.0126, F_C - f_C = +18.7518]  (1e-6)
+
+=== 2x5 + 5x2 (both orientations)
+    C: 1 maximal overlap(s), sites [4];  s[C] = +1 S[4] -2 S[2] +1 S[1]
+    err[A] =   +0.2619   err[B] =   +0.2619   err[C] =  +93.8261   forecast =  -93.3022   err[A+B] = -102.3682   second order = -9.0659
+    identity at xi*: F_AB - F_A - F_B + F_C = -5.55e-16   [F_A - f_A = +5.2261, F_B - f_B = +5.2261, F_C - f_C = +19.5182]  (1e-6)
+
+=== 3x4 + 4x3 (both orientations)
+    C: 1 maximal overlap(s), sites [9];  s[C] = +1 S[9] -2 S[6] +1 S[4]
+    err[A] =   +0.2151   err[B] =   +0.2151   err[C] =   +1.4812   forecast =   -1.0509   err[A+B] =   -1.1520   second order = -0.1010
+    identity at xi*: F_AB - F_A - F_B + F_C = -2.00e-15   [F_A - f_A = +0.0533, F_B - f_B = +0.0533, F_C - f_C = +0.2076]  (1e-6)
+
+=== 3x4 without corners: one + rotated
+    C: 4 maximal overlap(s), sites [6];  s[C] = +4 S[6] -3 S[5] -3 S[4] -4 S[4] +8 S[3] -2 S[2]
+    err[A] =   -8.2230   err[B] =   -8.2230   err[C] =  -20.1744   forecast =   +3.7284   err[A+B] =   +1.4870   second order = -2.2414
+    identity at xi*: F_AB - F_A - F_B + F_C = -9.99e-16   [F_A - f_A = +0.9128, F_B - f_B = +0.9128, F_C - f_C = +4.0670]  (1e-6)
+
+=== 4x4 without 2 opposite corners: one + rotated
+    C: 5 maximal overlap(s), sites [12, 10];  s[C] = +1 S[12] +4 S[10] -8 S[9] -3 S[9] +4 S[8] +2 S[8]
+    err[A] =   +0.0632   err[B] =   +0.0632   err[C] =   +0.0900   forecast =   +0.0363   err[A+B] =   +0.0358   second order = -0.0005
+    identity at xi*: F_AB - F_A - F_B + F_C = +2.33e-15   [F_A - f_A = +0.0003, F_B - f_B = +0.0003, F_C - f_C = +0.0011]  (1e-6)
+
+=== 3x5 + 5x3 without corners  +  cross 4x4
+    C: 8 maximal overlap(s), sites [9];  s[C] = +8 S[9] -4 S[8] -6 S[8] -2 S[7] -4 S[6] +4 S[6] +8 S[5] -1 S[5] -3 S[4]
+    err[A] =   -3.8255   err[B] =   +0.1207   err[C] =   -3.7727   forecast =   +0.0679   err[A+B] =   +0.0900   second order = +0.0221
+    identity at xi*: F_AB - F_A - F_B + F_C = -3.00e-15   [F_A - f_A = +0.5829, F_B - f_B = +0.0007, F_C - f_C = +0.5615]  (1e-6)
+
+=== cross 5x5 (13 sites) + cross 4x4
+    C: 4 maximal overlap(s), sites [10];  s[C] = +4 S[10] -6 S[8] -2 S[8] -2 S[7] +8 S[6] -1 S[5] -1 S[4]
+    err[A] =   -2.4668   err[B] =   +0.1207   err[C] =   -2.3407   forecast =   -0.0054   err[A+B] =   +0.0409   second order = +0.0463
+    identity at xi*: F_AB - F_A - F_B + F_C = -1.44e-15   [F_A - f_A = +0.6932, F_B - f_B = +0.0029, F_C - f_C = +0.6498]  (1e-6)
+
+=== cross 5x5 (13 sites) + 3x4 + 4x3
+    C: 12 maximal overlap(s), sites [10, 8];  s[C] = +4 S[10] -3 S[9] +8 S[8] -2 S[8] -8 S[7] -8 S[7] -8 S[7] +8 S[6] +4 S[6] +8 S[6] -3 S[4]
+    err[A] =   -2.4668   err[B] =   -1.1520   err[C] =   -4.8675   forecast =   +1.2488   err[A+B] =   +1.1146   second order = -0.1341
+    identity at xi*: F_AB - F_A - F_B + F_C = -2.66e-15   [F_A - f_A = +0.7243, F_B - f_B = +0.0606, F_C - f_C = +0.9190]  (1e-6)
+
+exact beta f at beta J = 0.2: -0.7345308123
+
+=== K1 + 2x2 at beta J = 0.20
+    C: 4 maximal overlap(s), sites [3];  s[C] = +4 S[3] -6 S[2] -2 S[2] +5 S[1]
+    err[A] = -2480.0222   err[B] =   +2.9542   err[C] = -2472.7782   forecast =   -4.2898   err[A+B] =   +0.2453   second order = +4.5351
+    identity at xi*: F_AB - F_A - F_B + F_C = -1.11e-16   [F_A - f_A = +543.7173, F_B - f_B = +0.0179, F_C - f_C = +539.2001]  (1e-6)
+
+=== K1 + 2x2 at beta J = 0.30
+    C: 4 maximal overlap(s), sites [3];  s[C] = +4 S[3] -6 S[2] -2 S[2] +5 S[1]
+    err[A] =    none     err[B] =  +93.8261   err[C] =    none     forecast =    none     err[A+B] =  +18.6397
+    identity at xi*: F_AB - F_A - F_B + F_C = -6.66e-16   [F_A - f_A = none, F_B - f_B = +2.6603, F_C - f_C = none]  (1e-6)
+
+total 39 s

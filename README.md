@@ -82,6 +82,12 @@ m = CVM([hexagon()], tr, engine="auto")        # a site with its six neighbours
 print(critical_point(m, 0.15)[0])              # 0.263501  (exact ln(3)/4 = 0.274653)
 ```
 
+`overlap(A, B)` returns the set of maximal intersections of the clusters of two sets. The entropies of the
+approximations satisfy s[A + B] = s[A] + s[B] − s[overlap(A, B)], so that, to first order, the error of a composite
+set is the sum of the errors of its parts minus the error of the overlap set. This explains why elongated clusters
+are taken in one orientation: the strip 2×n and its rotated copy overlap in the square 2×2, the coarsest
+approximation of the hierarchy.
+
 ## Solving at a given temperature
 
 ```python
@@ -201,13 +207,14 @@ Scripts in `examples/` print their results; the stored output is in `examples/ou
 | `run_degeneracy_strips.py`, `run_degeneracy_newton.py`, `run_degeneracy_2x3_iterations.py`, `run_isotherm_branch.py` | loss of the solution inside the binodal (Fig. 4b of Russ. J. Phys. Chem. A 97, 947) |
 | `run_planes3d*.py`, `run_cubes_*.py`, `run_chain_tetra4.py` | larger sets of basic clusters on the simple cubic lattice |
 | `triangular/` | triangular lattice: critical points of compact sets and of strips of one orientation (`run_tc_*.py`), families grown from the hexagon (`run_hexagon_family.py`), starting points (`run_triangle_start.py`, `run_single_chain.py`), walks along the isotherm (`run_isotherm_*.py`), sets that fail (`run_failures*.py`); several scripts take the set name or size as an argument, see their first lines |
-| `paper/` | scripts and stored output behind the tables of the paper on the universal solver: strips 2×n at the exact critical point up to 2×11, compact shapes against strips, the 4×4 square, critical points and magnetization of the 20- and 23-site sets on the simple cubic lattice |
+| `paper/` | scripts and stored output behind the tables of the paper on the universal solver: strips 2×n at the exact critical point up to 2×11, rectangles m×n (`paper_mxn_scaling.py`), compact shapes against strips, the 4×4 square, critical points and magnetization of the 20- and 23-site sets on the simple cubic lattice, the ordered branch entered from the critical point (`paper_3d_branch.py`; `paper_2d_branch.py` for a rectangle m×n at the exact critical point), the rhombus 4×4 on the triangular lattice up to βJ = 0.35 by continuation in β (`paper_tri_rhomb4.py`) |
+| `overlap/` | the overlap identity s[A + B] = s[A] + s[B] − s[C] and the first-order rule for the error of a composite set (`run_overlap_identity.py`); the zigzag series B of Kikuchi and Brush (1967) up to 21 sites (`run_kikuchi_brush_B.py`); a diagonal ladder of plaquettes in one and in both orientations (`run_ladder.py`); Table I of Kikuchi and Brush recomputed from its degeneracy factors by a program that does not use the package (`run_kikuchi_brush_table1.py`); a rectangle in both orientations: divergence of the susceptibility and the end of the ordered solution (`run_both_orientations.py`); strips with types by D2 and by D4 (`run_series_C_types.py`); the region of degeneracy (loss of the solution at fixed magnetization) for sets in both orientations, where it cuts the coexistence curve (`run_degeneracy_both.py`) |
 
 ## Tests
 
     pytest -q
 
-51 tests with the compiled kernel, 29 without it (the kernel-dependent tests run once per kernel),
+55 tests with the compiled kernel, 32 without it (the kernel-dependent tests run once per kernel),
 about half a minute to two minutes: the triangular lattice (symmetry group D6, shapes, critical points against the
 exact solution; `tests/test_triangular.py`), critical points in 2D (2×2, star + 2×2, 3×3, 3×4 without corners,
 4×4 without corners) and in 3D (pair, square, cube, star + cube, compared with Table I of
@@ -235,6 +242,18 @@ of the solution methods and of the closed-form 2×2 solution with the iterative 
 `xi` are the correlation functions ⟨σ…σ⟩ of all subclusters, one per symmetry type; cluster
 probabilities are their Hadamard transform. Strips 2×n are taken in one orientation with types
 by D4; `symmetrize=True` adds the second orientation and gives a different approximation.
+
+## Changes in 0.4.2
+
+- `examples/paper/offcritical_degeneracy/` and `examples/paper/degeneracy_isotherms/`: scripts and data of the
+  calculations added to the paper on 8-9 December 2026 (strips away from the critical point, crosses, overlap on the
+  simple cubic lattice, timing, region of degeneracy: isotherms by pseudo-arclength continuation, binodal and ends of
+  the branch of the isotherm for eight cluster sets, figures of the paper). Each folder has a `README.txt`.
+- `examples/run_isotherm_branch.py`: the test that rejects a jump to another branch now compares the unknowns only
+  (the given magnetisation is excluded) with a threshold of 0.25 of the predictor step. With the old test the branch
+  could pass a narrow fold, so that the threshold of 2×3 depended on the step (1.3122-1.3128 instead of
+  1.3120-1.3122). `out_isotherm_branch.txt` is recomputed.
+- No change in the library `cvm_bulk` itself.
 
 ## Status and limitations
 
