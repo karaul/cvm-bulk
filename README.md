@@ -2,10 +2,12 @@
 
 [![tests](https://github.com/karaul/cvm-bulk/actions/workflows/tests.yml/badge.svg)](https://github.com/karaul/cvm-bulk/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.15298-b31b1b.svg)](https://arxiv.org/abs/2612.15298)
 
 Cluster variation method (CVM) for the homogeneous phase of the Ising model / lattice gas
 on the square (2D), triangular (2D) and simple cubic (3D) lattices, for an arbitrary set of basic
-clusters. One code serves all three lattices.
+clusters. One code serves all three lattices. The algorithm and the tests are described in
+E. V. Votyakov, [arXiv:2612.15298](https://arxiv.org/abs/2612.15298) (see [Citing](#citing)).
 
 - **Geometry is automatic.** Cluster shapes, the symmetry group of the lattice, the Möbius
   (overlap) coefficients and the types of correlation functions are built from the list of
@@ -207,7 +209,7 @@ Scripts in `examples/` print their results; the stored output is in `examples/ou
 | `run_degeneracy_strips.py`, `run_degeneracy_newton.py`, `run_degeneracy_2x3_iterations.py`, `run_isotherm_branch.py` | loss of the solution inside the binodal (Fig. 4b of Russ. J. Phys. Chem. A 97, 947) |
 | `run_planes3d*.py`, `run_cubes_*.py`, `run_chain_tetra4.py` | larger sets of basic clusters on the simple cubic lattice |
 | `triangular/` | triangular lattice: critical points of compact sets and of strips of one orientation (`run_tc_*.py`), families grown from the hexagon (`run_hexagon_family.py`), starting points (`run_triangle_start.py`, `run_single_chain.py`), walks along the isotherm (`run_isotherm_*.py`), sets that fail (`run_failures*.py`); several scripts take the set name or size as an argument, see their first lines |
-| `paper/` | scripts and stored output behind the tables of the paper on the universal solver: strips 2×n at the exact critical point up to 2×11, rectangles m×n (`paper_mxn_scaling.py`), compact shapes against strips, the 4×4 square, critical points and magnetization of the 20- and 23-site sets on the simple cubic lattice, the ordered branch entered from the critical point (`paper_3d_branch.py`; `paper_2d_branch.py` for a rectangle m×n at the exact critical point), the rhombus 4×4 on the triangular lattice up to βJ = 0.35 by continuation in β (`paper_tri_rhomb4.py`) |
+| `paper/` | scripts and stored output behind the tables of the paper on the universal solver ([arXiv:2612.15298](https://arxiv.org/abs/2612.15298)): strips 2×n at the exact critical point up to 2×11, rectangles m×n (`paper_mxn_scaling.py`), compact shapes against strips, the 4×4 square, critical points and magnetization of the 20- and 23-site sets on the simple cubic lattice, the ordered branch entered from the critical point (`paper_3d_branch.py`; `paper_2d_branch.py` for a rectangle m×n at the exact critical point), the rhombus 4×4 on the triangular lattice up to βJ = 0.35 by continuation in β (`paper_tri_rhomb4.py`) |
 | `overlap/` | the overlap identity s[A + B] = s[A] + s[B] − s[C] and the first-order rule for the error of a composite set (`run_overlap_identity.py`); the zigzag series B of Kikuchi and Brush (1967) up to 21 sites (`run_kikuchi_brush_B.py`); a diagonal ladder of plaquettes in one and in both orientations (`run_ladder.py`); Table I of Kikuchi and Brush recomputed from its degeneracy factors by a program that does not use the package (`run_kikuchi_brush_table1.py`); a rectangle in both orientations: divergence of the susceptibility and the end of the ordered solution (`run_both_orientations.py`); strips with types by D2 and by D4 (`run_series_C_types.py`); the region of degeneracy (loss of the solution at fixed magnetization) for sets in both orientations, where it cuts the coexistence curve (`run_degeneracy_both.py`) |
 
 ## Tests
@@ -267,6 +269,30 @@ by D4; `symmetrize=True` adds the second orientation and gives a different appro
 
 The author is glad to explain any detail privately: karaul@gmail.com.
 
+## Citing
+
+If you use cvm-bulk, please cite the paper:
+
+    E. V. Votyakov, A universal cluster variation solver in the Hadamard basis: controlled accuracy
+    for the Ising model in two and three dimensions, arXiv:2612.15298 [cond-mat.stat-mech] (2026).
+
+```bibtex
+@misc{Votyakov2026cvm,
+  author        = {Votyakov, E. V.},
+  title         = {A universal cluster variation solver in the {Hadamard} basis: controlled accuracy
+                   for the {Ising} model in two and three dimensions},
+  year          = {2026},
+  eprint        = {2612.15298},
+  archivePrefix = {arXiv},
+  primaryClass  = {cond-mat.stat-mech},
+  doi           = {10.48550/arXiv.2612.15298},
+  url           = {https://arxiv.org/abs/2612.15298}
+}
+```
+
+The results in the paper were obtained with version 0.4.2 (tag `v0.4.2`). `CITATION.cff` lists the paper
+together with the earlier articles the code builds on.
+
 ## License
 
-MIT, see `LICENSE`. If you use the code, please cite it as described in `CITATION.cff`.
+MIT, see `LICENSE`. If you use the code, please cite it as described in [Citing](#citing).

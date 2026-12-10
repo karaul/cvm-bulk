@@ -7,6 +7,17 @@ repository-code: "https://github.com/karaul/cvm-bulk"
 authors:
   - family-names: Votyakov
     given-names: E. V.
+preferred-citation:
+  type: article
+  title: "A universal cluster variation solver in the Hadamard basis: controlled accuracy for the Ising model in two and three dimensions"
+  authors:
+    - family-names: Votyakov
+      given-names: E. V.
+  journal: "arXiv preprint arXiv:2612.15298 [cond-mat.stat-mech]"
+  year: 2026
+  month: 12
+  doi: 10.48550/arXiv.2612.15298
+  url: "https://arxiv.org/abs/2612.15298"
 references:
   - type: article
     title: "A Simple Highly Accurate Algebraic Model of Phase Transitions on Square, Hexagonal, and Triangular Flat Faces"
