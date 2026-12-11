@@ -1,0 +1,21 @@
+{
+  "title": "cvm-bulk: cluster variation method for the homogeneous phase on the square, triangular and simple cubic lattices",
+  "upload_type": "software",
+  "description": "<p>Universal cluster variation method (CVM) solver in the Hadamard (Walsh) basis for the homogeneous phase of the Ising model on the square, triangular and simple cubic lattices, with controlled accuracy through the choice of the basic cluster. Described in E. V. Votyakov, arXiv:2612.15298.</p>",
+  "creators": [
+    {
+      "name": "Votyakov, Evgeny V.",
+      "orcid": "0000-0002-6345-4726"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "cluster variation method",
+    "Ising model",
+    "Hadamard basis",
+    "generalized belief propagation",
+    "square lattice",
+    "triangular lattice",
+    "simple cubic lattice"
+  ]
+}

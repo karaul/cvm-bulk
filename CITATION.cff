@@ -2,17 +2,20 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it and the articles below."
 title: "cvm-bulk: cluster variation method for the homogeneous phase on the square, triangular and simple cubic lattices"
 version: 0.4.2
+doi: 10.5281/zenodo.25098886
 license: MIT
 repository-code: "https://github.com/karaul/cvm-bulk"
 authors:
   - family-names: Votyakov
     given-names: E. V.
+    orcid: "https://orcid.org/0000-0002-6345-4726"
 preferred-citation:
   type: article
   title: "A universal cluster variation solver in the Hadamard basis: controlled accuracy for the Ising model in two and three dimensions"
   authors:
     - family-names: Votyakov
       given-names: E. V.
+      orcid: "https://orcid.org/0000-0002-6345-4726"
   journal: "arXiv preprint arXiv:2612.15298 [cond-mat.stat-mech]"
   year: 2026
   month: 12
@@ -24,6 +27,7 @@ references:
     authors:
       - family-names: Votyakov
         given-names: E. V.
+        orcid: "https://orcid.org/0000-0002-6345-4726"
       - family-names: Tovbin
         given-names: Yu. K.
     journal: "Russian Journal of Physical Chemistry A"
@@ -36,6 +40,7 @@ references:
     authors:
       - family-names: Votyakov
         given-names: E. V.
+        orcid: "https://orcid.org/0000-0002-6345-4726"
       - family-names: Tovbin
         given-names: Yu. K.
     journal: "Russian Journal of Physical Chemistry A"
@@ -48,5 +53,6 @@ references:
     authors:
       - family-names: Votyakov
         given-names: E. V.
+        orcid: "https://orcid.org/0000-0002-6345-4726"
     repository-code: "https://github.com/karaul/cvm-plaquette"
     notes: "Source of cvm_bulk/plaquette.py; described in arXiv:2612.06364"
