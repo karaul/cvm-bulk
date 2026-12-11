@@ -1,0 +1,11 @@
+cvm-bulk
+Copyright (c) 2026 E. V. Votyakov (ORCID 0000-0002-6345-4726)
+
+This software was written by E. V. Votyakov. It implements the cluster
+variation method described in arXiv:2612.15298 and in the author's articles
+in the Russian Journal of Physical Chemistry A (2022-2023).
+
+Redistributions and derived works must keep this notice and the LICENSE file
+(MIT terms). Publications that use results obtained with this software are
+asked to cite arXiv:2612.15298 and the software DOI 10.5281/zenodo.25098886
+(see CITATION.cff).

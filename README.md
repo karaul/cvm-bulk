@@ -293,6 +293,10 @@ If you use cvm-bulk, please cite the paper:
 The results in the paper were obtained with version 0.4.2 (tag `v0.4.2`). `CITATION.cff` lists the paper
 together with the earlier articles the code builds on.
 
+To cite the software itself:
+
+    E. V. Votyakov, cvm-bulk (software), Zenodo, doi:10.5281/zenodo.25098886.
+
 ## License
 
-MIT, see `LICENSE`. If you use the code, please cite it as described in [Citing](#citing).
+MIT, see `LICENSE` and `NOTICE`. If you use the code, please cite it as described in [Citing](#citing).
