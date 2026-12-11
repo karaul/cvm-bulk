@@ -1,6 +1,7 @@
 # cvm-bulk
 
 [![tests](https://github.com/karaul/cvm-bulk/actions/workflows/tests.yml/badge.svg)](https://github.com/karaul/cvm-bulk/actions/workflows/tests.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25098886.svg)](https://doi.org/10.5281/zenodo.25098886)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![arXiv](https://img.shields.io/badge/arXiv-2612.15298-b31b1b.svg)](https://arxiv.org/abs/2612.15298)
 
