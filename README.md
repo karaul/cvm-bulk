@@ -37,6 +37,8 @@ Russ. J. Phys. Chem. A **97**, 1089 (2023) and **97**, 947 (2023).
 - [Initial guess](#initial-guess)
 - [Progress output and work limit](#progress-output-and-work-limit)
 - [Compiled kernel](#compiled-kernel)
+- [User guide](docs/guide/README.md)
+- [LaTeX output](#latex-output)
 - [Examples](#examples)
 - [Tests](#tests)
 - [Repository layout](#repository-layout)
@@ -194,12 +196,32 @@ With `engine="auto"` a missing library is replaced by numpy without a message, s
 `CVM_KERNEL_LIB` and next to `cvm_bulk/kernel.py`. One conjugate-gradient pass is 7–9 times
 faster in the compiled kernel than in numpy.
 
+## LaTeX output
+
+`cvm_bulk.latex` writes the entropy formula of an approximation with a picture in place of every cluster
+(as in the appendix of the paper) and the picture of a single cluster, ready to paste into a document:
+
+```python
+from cvm_bulk import CVM, Lattice, rect, cluster_tikz, entropy_latex
+from cvm_bulk.latex import PREAMBLE, preview
+cluster_tikz(rect(2, 3))                                     # '\sqcluster{0/0,0/1,1/0,1/1,2/0,2/1}'
+row = entropy_latex(CVM([rect(2, 4)], Lattice(2, "D4"), symmetrize=True), label=r"$2\times4+4\times2$")
+preview(row, "entropy.tex")          # standalone file with PREAMBLE; compiled if pdflatex is installed
+```
+
+Orientations of one shape are written as separate terms (2×4 + 4×2: S[2×4] + S[4×2] − S[2×3] − S[3×2] − …);
+`explicit=False` merges them. Details: [guide, chapter 2](docs/guide/02_defining_a_model.md#latex-output).
+
 ## Examples
+
+A user guide with chapters 0–3 (quick start, concepts, defining a model, solving one point) is in
+[`docs/guide/`](docs/guide/README.md); its examples are in `examples/guide/`.
 
 Scripts in `examples/` print their results; the stored output is in `examples/out_*.txt`.
 
 | script | what it shows |
 |---|---|
+| `guide/isotherm_points.py`, `guide/binodal_isotherms.py` | small clusters, about a second each: an isotherm as a loop over points at fixed magnetization (van der Waals loop, spinodal, loss of the solution below T_g); the binodal as a loop over isotherms, each followed in the field to h = 0, against the exact magnetization |
 | `run_2d.py`, `run_3d.py`, `run_18.py` | critical points of the standard approximations in 2D and 3D, the 18-site approximation |
 | `run_2d_strip.py`, `run_chain_strips.py`, `run_trajectory.py` | strips 2×n and chains of approximations |
 | `run_plaquette_start.py` | closed-form 2×2 solution as a start: chain, plaquette spread and cold start compared |
@@ -234,9 +256,11 @@ of the solution methods and of the closed-form 2×2 solution with the iterative 
 | `cvm_bulk/chain.py` | chains of approximations: `default_trajectory`, `solve_along` |
 | `cvm_bulk/plaquette.py` | closed-form solution of the 2×2 approximation |
 | `cvm_bulk/kernel.py` | numpy kernel and the wrapper of the compiled library |
+| `cvm_bulk/latex.py` | LaTeX output: pictures of clusters, entropy formulas |
 | `cvm_bulk/progress.py`, `cvm_bulk/exact.py` | progress output; exact reference values |
 | `native/` | kernel sources (Fortran and C) and the build script |
 | `examples/`, `tests/` | example scripts with stored output; regression tests |
+| `docs/guide/` | user guide (chapters 0–3) |
 
 ## Notation
 
@@ -245,6 +269,14 @@ of the solution methods and of the closed-form 2×2 solution with the iterative 
 `xi` are the correlation functions ⟨σ…σ⟩ of all subclusters, one per symmetry type; cluster
 probabilities are their Hadamard transform. Strips 2×n are taken in one orientation with types
 by D4; `symmetrize=True` adds the second orientation and gives a different approximation.
+
+## Changes in 0.4.4
+
+- `cvm_bulk/latex.py`: `cluster_tikz` (picture of one cluster), `entropy_latex` and `entropy_terms` (entropy
+  formula with pictures, orientations written out or merged), `PREAMBLE`, `standalone`, `preview`;
+  `tests/test_latex.py`.
+- `docs/guide/`: user guide, chapters 0–3; `examples/guide/`: isotherm as a loop over points, binodal as a
+  loop over isotherms.
 
 ## Changes in 0.4.2
 

@@ -8,6 +8,7 @@ from .solver import CVM, Result, Divergence, solve_ok, critical_point
 from .kernel import fwht, find_library
 from .chain import default_trajectory, solve_along
 from .isotherm import field_walk, Walk
+from .latex import cluster_tikz, entropy_latex, entropy_terms, PREAMBLE as LATEX_PREAMBLE
 from . import exact, progress, plaquette
 
-__version__ = "0.4.2"
+__version__ = "0.4.4"
