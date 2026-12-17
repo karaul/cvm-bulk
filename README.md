@@ -10,6 +10,18 @@ on the square (2D), triangular (2D) and simple cubic (3D) lattices, for an arbit
 clusters. One code serves all three lattices. The algorithm and the tests are described in
 E. V. Votyakov, [arXiv:2612.15298](https://arxiv.org/abs/2612.15298) (see [Citing](#citing)).
 
+![Error of the free energy vs Onsager, 2D Ising](docs/img/bp_benchmark_2d_ising.png)
+
+*2D Ising model at zero field: error of the free energy per site against the
+exact (Onsager) value. Grey: the Bethe approximation, i.e. the fixed point of
+belief propagation (BP). Green: BP with loop-cluster corrections from Midha and
+Zhang, [arXiv:2510.02290](https://arxiv.org/abs/2510.02290), Fig. 4c (read from
+the figure). Blue to violet: cvm-bulk with 2×n rectangles, each point a fraction
+of a second to a few seconds on a laptop. Already the 2×2 plaquette is more
+accurate than the corrected BP near the critical point, and longer rectangles
+gain orders of magnitude. Script and data:
+[examples/readme_figure](examples/readme_figure).*
+
 - **Geometry is automatic.** Cluster shapes, the symmetry group of the lattice, the Möbius
   (overlap) coefficients and the types of correlation functions are built from the list of
   basic clusters.
