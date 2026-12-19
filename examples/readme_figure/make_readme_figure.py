@@ -4,6 +4,7 @@ cvm-bulk rectangles 2xn (Newton-Krylov; ordered branch taken below T_c where low
 the Bethe (BP) approximation, and cluster-corrected BP from Midha and Zhang,
 arXiv:2510.02290, Fig. 4c (read from the figure, about +-0.1 decade).
 Data in df_all.json and mz_digitized.json; run from any directory.
+df_all.json is computed from scratch by compute_data.py (several minutes with the compiled kernel).
 """
 import json, math, os
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
